@@ -376,8 +376,14 @@ function Footer() {
         </nav>
       </div>
       <div className="border-t">
-        <div className="wrap flex flex-wrap items-center justify-between gap-3 py-5 pb-24 text-sm text-muted-foreground sm:pb-5">
+        <div className="wrap flex flex-wrap items-center justify-between gap-3 py-5 pb-24 text-sm text-muted-foreground sm:grid sm:grid-cols-[1fr_auto_1fr] sm:pb-5">
           <span>© {new Date().getFullYear()} {siteName}</span>
+          <span className="order-last w-full sm:order-none sm:w-auto">
+            {t("Developed by", "ডেভেলপ করেছে")}{" "}
+            <a href="https://nexolioit.com/" target="_blank" rel="noopener" className="font-medium text-foreground transition-colors hover:text-teal">
+              NexolioIT
+            </a>
+          </span>
           <Link to="/credits" className="ml-auto hover:text-foreground">
             {t("Photo credits", "ছবির কৃতজ্ঞতা")}
           </Link>
