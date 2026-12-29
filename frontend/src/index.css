@@ -1,0 +1,268 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/anek-bangla/wght.css";
+@import "@fontsource-variable/geist/wght.css";
+@import "@fontsource-variable/montserrat/wght.css";
+
+@custom-variant dark (&:is(.dark *, .dark));
+
+/* Neutral shadcn tokens with MyPower navy as the primary and teal as the only accent. */
+:root {
+  --teal: #0e8c9c;
+  --chart: #008fa3;
+  --background: #ffffff;
+  --foreground: #0a1b2e;
+  --card: #ffffff;
+  --card-foreground: #0a1b2e;
+  --popover: #ffffff;
+  --popover-foreground: #0a1b2e;
+  --secondary: #f4f6f8;
+  --secondary-foreground: #0a1b2e;
+  --muted: #f4f6f8;
+  --muted-foreground: #5b6876;
+  --accent: #f4f6f8;
+  --accent-foreground: #0a1b2e;
+  --primary: #0a1b2e;
+  --primary-foreground: #ffffff;
+  --border: #e4e8ec;
+  --input: #d3d9df;
+  --ring: #0e8c9c;
+  --destructive: #b42318;
+  --success: #12734f;
+  --gold: #a87400;
+}
+
+.dark {
+  color-scheme: dark;
+  --teal: #35bccb;
+  --chart: #1d9fb0;
+  --background: #08121d;
+  --foreground: #eef2f6;
+  --card: #0d1a28;
+  --card-foreground: #eef2f6;
+  --popover: #0d1a28;
+  --popover-foreground: #eef2f6;
+  --secondary: #132231;
+  --secondary-foreground: #eef2f6;
+  --muted: #132231;
+  --muted-foreground: #9aa8b6;
+  --accent: #132231;
+  --accent-foreground: #eef2f6;
+  --primary: #eef2f6;
+  --primary-foreground: #0a1b2e;
+  --border: #1e3042;
+  --input: #2f4458;
+  --ring: #35bccb;
+  --destructive: #ff8f87;
+  --success: #58d6a4;
+  --gold: #f6c945;
+}
+
+@theme inline {
+  --font-sans: "Geist Variable", "Anek Bangla Variable", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-logo: "Montserrat Variable", system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-teal: var(--teal);
+  --color-chart: var(--chart);
+  --color-gold: var(--gold);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  /* Every card, button and field of the shop has a 1px corner. The admin panel sets rounder ones below. */
+  --radius: var(--r, 1px);
+  --radius-xs: var(--r-s, 1px);
+  --radius-sm: var(--r-s, 1px);
+  --radius-md: var(--r, 1px);
+  --radius-lg: var(--r, 1px);
+  --radius-xl: var(--r-l, 1px);
+  --radius-2xl: var(--r-l, 1px);
+  --radius-3xl: var(--r-l, 1px);
+  --radius-4xl: var(--r-l, 1px);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  /* Bangla letters need no tracking and a little more height. */
+  :lang(bn) :is(h1, h2, h3) {
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+  b,
+  strong,
+  th {
+    font-weight: 500;
+  }
+  button,
+  [role="button"],
+  a {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+@layer components {
+  .wrap {
+    width: min(100% - 2rem, 80rem);
+    margin-inline: auto;
+  }
+  .h-section {
+    font-size: clamp(1.625rem, 1.3rem + 1.5vw, 2.625rem);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+  }
+
+  :lang(bn) .h-section {
+    letter-spacing: 0;
+  }
+
+  /* One studio backdrop and one light for every product. It stays light in the dark theme. */
+  .tile {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    place-items: center;
+    overflow: hidden;
+    background: radial-gradient(75% 65% at 50% 42%, #ffffff 0%, #f1f4f6 55%, #e3e8ec 100%);
+    color: #0a1b2e;
+  }
+  .studio {
+    filter: drop-shadow(0 22px 18px rgb(10 27 46 / 0.22)) drop-shadow(0 3px 3px rgb(10 27 46 / 0.12));
+  }
+
+  /* A photo card: full-bleed picture, a shade under the words, and a slow zoom on hover. */
+  .shade {
+    background: linear-gradient(180deg, rgb(6 12 19 / 0) 38%, rgb(6 12 19 / 0.55) 68%, rgb(6 12 19 / 0.9) 100%);
+  }
+  .lift {
+    transition:
+      border-color 0.5s,
+      box-shadow 0.5s;
+  }
+  .lift:hover {
+    border-color: color-mix(in srgb, var(--foreground) 22%, transparent);
+    box-shadow: 0 28px 56px -28px rgb(10 27 46 / 0.34);
+  }
+
+  /* Hero: a dark studio with a light behind the battery and a floor under it. */
+  .stage {
+    background:
+      radial-gradient(48% 46% at 50% 56%, rgb(126 168 196 / 0.62) 0%, rgb(58 97 126 / 0.34) 45%, transparent 100%),
+      linear-gradient(180deg, #060c13 0%, #0a1621 100%);
+  }
+  .stage-floor {
+    background: linear-gradient(180deg, rgb(5 10 16 / 0.72) 0%, #060c13 85%);
+    border-top: 1px solid rgb(255 255 255 / 0.07);
+  }
+  .stage-side {
+    background:
+      radial-gradient(42% 90% at 74% 55%, rgb(126 168 196 / 0.5) 0%, rgb(58 97 126 / 0.26) 50%, transparent 100%),
+      linear-gradient(180deg, #060c13 0%, #0a1621 100%);
+  }
+  .reflection {
+    transform: scaleY(-1);
+    mask-image: linear-gradient(0deg, rgb(0 0 0 / 0.34), transparent 46%);
+  }
+}
+
+/* Text written in the admin editor. */
+.rich > :first-child {
+  margin-top: 0;
+}
+.rich > :last-child {
+  margin-bottom: 0;
+}
+.rich :is(p, ul, ol, blockquote, img, hr) {
+  margin-block: 0.75em;
+}
+.rich :is(h2, h3, h4) {
+  margin: 1.25em 0 0.4em;
+  font-size: 1.15em;
+}
+.rich h2 {
+  font-size: 1.35em;
+}
+.rich ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+.rich ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.rich a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.rich blockquote {
+  border-left: 3px solid var(--teal);
+  padding-left: 1em;
+}
+.rich img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}

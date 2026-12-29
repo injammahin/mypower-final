@@ -1,0 +1,2437 @@
+[
+ {
+  "en": "Only {0} in stock",
+  "bn": "স্টকে আছে মাত্র {0}টি",
+  "group": "Home page"
+ },
+ {
+  "en": "Compare products from one category at a time",
+  "bn": "একবারে একই ক্যাটাগরির পণ্য তুলনা করুন",
+  "group": "Home page"
+ },
+ {
+  "en": "You can compare up to {0} products",
+  "bn": "সর্বোচ্চ {0}টি পণ্য তুলনা করা যায়",
+  "group": "Home page"
+ },
+ {
+  "en": "Added to compare",
+  "bn": "তুলনায় যোগ হয়েছে",
+  "group": "Home page"
+ },
+ {
+  "en": "Save to wishlist",
+  "bn": "উইশলিস্টে রাখুন",
+  "group": "Home page"
+ },
+ {
+  "en": "Compare",
+  "bn": "তুলনা করুন",
+  "group": "Home page"
+ },
+ {
+  "en": ", sample",
+  "bn": ", নমুনা",
+  "group": "Home page"
+ },
+ {
+  "en": "Add to cart",
+  "bn": "কার্টে যোগ করুন",
+  "group": "Home page"
+ },
+ {
+  "en": "Out of stock",
+  "bn": "স্টক শেষ",
+  "group": "Home page"
+ },
+ {
+  "en": "Battery model",
+  "bn": "ব্যাটারির মডেল",
+  "group": "Home page"
+ },
+ {
+  "en": "Shop batteries",
+  "bn": "ব্যাটারি দেখুন",
+  "group": "Home page"
+ },
+ {
+  "en": "All products",
+  "bn": "সব পণ্য",
+  "group": "Home page"
+ },
+ {
+  "en": "Energy",
+  "bn": "মোট শক্তি",
+  "group": "Home page"
+ },
+ {
+  "en": "Full charge at 30A",
+  "bn": "30A চার্জারে ফুল চার্জ",
+  "group": "Home page"
+ },
+ {
+  "en": "50 months in total",
+  "bn": "মোট ৫০ মাস",
+  "group": "Home page"
+ },
+ {
+  "en": "30 guarantee + 20 warranty",
+  "bn": "৩০ গ্যারান্টি + ২০ ওয়ারেন্টি",
+  "group": "Home page"
+ },
+ {
+  "en": "Built-in BMS",
+  "bn": "বিল্ট-ইন BMS",
+  "group": "Home page"
+ },
+ {
+  "en": "Protects every cell",
+  "bn": "প্রতিটি সেলের সুরক্ষা",
+  "group": "Home page"
+ },
+ {
+  "en": "Cash on delivery",
+  "bn": "ক্যাশ অন ডেলিভারি",
+  "group": "Home page"
+ },
+ {
+  "en": "Or ask about EMI",
+  "bn": "অথবা কিস্তিতে জানুন",
+  "group": "Home page"
+ },
+ {
+  "en": "Talk to a person",
+  "bn": "সরাসরি কথা বলুন",
+  "group": "Home page"
+ },
+ {
+  "en": "By phone or WhatsApp",
+  "bn": "ফোনে বা হোয়াটসঅ্যাপে",
+  "group": "Home page"
+ },
+ {
+  "en": "What are you looking for?",
+  "bn": "কী খুঁজছেন?",
+  "group": "Home page"
+ },
+ {
+  "en": "Shop all",
+  "bn": "সব পণ্য দেখুন",
+  "group": "Home page"
+ },
+ {
+  "en": "1 product",
+  "bn": "{0}টি পণ্য",
+  "group": "Home page"
+ },
+ {
+  "en": "{0} products",
+  "bn": "{0}টি পণ্য",
+  "group": "Home page"
+ },
+ {
+  "en": "Start with your voltage",
+  "bn": "আগে ভোল্টেজ মিলিয়ে নিন",
+  "group": "Home page"
+ },
+ {
+  "en": "Read it on your easy-bike's motor controller. 51.2V and 64V packs are not interchangeable.",
+  "bn": "ইজি বাইকের কন্ট্রোলারে লেখা থাকে। 51.2V ও 64V ব্যাটারি একটির বদলে আরেকটি চলে না।",
+  "group": "Home page"
+ },
+ {
+  "en": "Compare all three",
+  "bn": "তিনটির তুলনা করুন",
+  "group": "Home page"
+ },
+ {
+  "en": "Weight",
+  "bn": "ওজন",
+  "group": "Home page"
+ },
+ {
+  "en": "{0} cells working as one",
+  "bn": "{0}টি সেল, একসাথে এক শক্তি",
+  "group": "Home page"
+ },
+ {
+  "en": "Each LiFePO₄ cell is 3.2V. Put {0} in series and you get {1}V. Drag the charge level to see how much energy is stored.",
+  "bn": "প্রতিটি LiFePO₄ সেল 3.2V। {0}টি সেল সিরিজে জুড়ে হয় {1}V। চার্জ লেভেল টেনে দেখুন কতটা শক্তি জমা আছে।",
+  "group": "Home page"
+ },
+ {
+  "en": "Play a full charge",
+  "bn": "পুরো চার্জ দেখুন",
+  "group": "Home page"
+ },
+ {
+  "en": "Charge level",
+  "bn": "চার্জ লেভেল",
+  "group": "Home page"
+ },
+ {
+  "en": "Energy stored",
+  "bn": "জমা শক্তি",
+  "group": "Home page"
+ },
+ {
+  "en": "Time to full, 30A charger",
+  "bn": "ফুল হতে বাকি, 30A চার্জারে",
+  "group": "Home page"
+ },
+ {
+  "en": "Full",
+  "bn": "ফুল চার্জ",
+  "group": "Home page"
+ },
+ {
+  "en": "An estimate from the leaflet's charging time. Real charging slows near full.",
+  "bn": "লিফলেটের চার্জিং সময় থেকে আনুমানিক হিসাব। ফুলের কাছাকাছি চার্জ ধীর হয়।",
+  "group": "Home page"
+ },
+ {
+  "en": "Recommended",
+  "bn": "আমাদের পছন্দ",
+  "group": "Home page"
+ },
+ {
+  "en": "Phones and accessories",
+  "bn": "ফোন ও এক্সেসরিজ",
+  "group": "Home page"
+ },
+ {
+  "en": "A battery rickshaw carrying a passenger",
+  "bn": "যাত্রীসহ একটি ব্যাটারিচালিত রিকশা",
+  "group": "Home page"
+ },
+ {
+  "en": "Which battery fits my easy-bike?",
+  "bn": "আমার ইজি বাইকে কোন ব্যাটারি লাগবে?",
+  "group": "Home page"
+ },
+ {
+  "en": "Coming soon",
+  "bn": "শীঘ্রই আসছে",
+  "group": "Home page"
+ },
+ {
+  "en": "What customers say",
+  "bn": "ক্রেতারা যা বলছেন",
+  "group": "Home page"
+ },
+ {
+  "en": "Shop by brand",
+  "bn": "ব্র্যান্ড অনুযায়ী দেখুন",
+  "group": "Home page"
+ },
+ {
+  "en": "Before you buy",
+  "bn": "কেনার আগে জেনে নিন",
+  "group": "Home page"
+ },
+ {
+  "en": "Ask us anything",
+  "bn": "প্রশ্ন আছে? জানান",
+  "group": "Home page"
+ },
+ {
+  "en": "Leave your number and we will call you back.",
+  "bn": "নম্বর দিয়ে রাখুন, আমরা কল করব।",
+  "group": "Home page"
+ },
+ {
+  "en": "Lithium batteries for easy-bikes, phones and accessories",
+  "bn": "ইজি বাইকের লিথিয়াম ব্যাটারি, ফোন ও এক্সেসরিজ",
+  "group": "Home page"
+ },
+ {
+  "en": "bn",
+  "bn": "বাংলা",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Shop",
+  "bn": "শপ",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "See all products",
+  "bn": "সব পণ্য দেখুন",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Light theme",
+  "bn": "লাইট থিম",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Dark theme",
+  "bn": "ডার্ক থিম",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Search products",
+  "bn": "পণ্য খুঁজুন",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Track order",
+  "bn": "অর্ডার ট্র্যাক",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Open menu",
+  "bn": "মেনু খুলুন",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Main",
+  "bn": "প্রধান",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Wishlist",
+  "bn": "উইশলিস্ট",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Account",
+  "bn": "অ্যাকাউন্ট",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Cart, {0} items",
+  "bn": "কার্ট, {0}টি পণ্য",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Menu",
+  "bn": "মেনু",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Contact",
+  "bn": "যোগাযোগ",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Cookies",
+  "bn": "কুকি",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "May we use cookies to count visits and measure our ads? The shop works either way.",
+  "bn": "ভিজিট গণনা ও বিজ্ঞাপনের ফল দেখতে কুকি ব্যবহার করতে পারি? না চাইলেও শপ ঠিকমতো চলবে।",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Privacy policy",
+  "bn": "গোপনীয়তা নীতি",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "No",
+  "bn": "না",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Allow",
+  "bn": "অনুমতি দিন",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Your trusted partner",
+  "bn": "আপনার বিশ্বস্ত প্রতিষ্ঠান",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Help",
+  "bn": "সহায়তা",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Company",
+  "bn": "প্রতিষ্ঠান",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Photo credits",
+  "bn": "ছবির কৃতজ্ঞতা",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Skip to content",
+  "bn": "মূল অংশে যান",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Chat on WhatsApp",
+  "bn": "হোয়াটসঅ্যাপে কথা বলুন",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Home",
+  "bn": "হোম",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Breadcrumb",
+  "bn": "পথ",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "64V battery, earbuds, charger…",
+  "bn": "64V ব্যাটারি, ইয়ারবাড, চার্জার…",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Recent searches",
+  "bn": "সাম্প্রতিক খোঁজ",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Clear",
+  "bn": "মুছুন",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "No match. Try a voltage, a brand or a product type.",
+  "bn": "কিছু পাওয়া যায়নি। ভোল্টেজ, ব্র্যান্ড বা পণ্যের ধরন লিখে দেখুন।",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "This page is unplugged",
+  "bn": "এই পেজটি সংযুক্ত নেই",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "The link may be old, or the product was removed.",
+  "bn": "লিংকটি পুরোনো হতে পারে, অথবা পণ্যটি সরানো হয়েছে।",
+  "group": "Header, footer and search"
+ },
+ {
+  "en": "Compare products",
+  "bn": "পণ্যের তুলনা",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Rows that differ are highlighted.",
+  "bn": "যেসব তথ্যে পার্থক্য আছে সেগুলো হাইলাইট করা।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Choose products to compare",
+  "bn": "তুলনার জন্য পণ্য বেছে নিন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Compare the three MyPower batteries",
+  "bn": "তিনটি মাই পাওয়ার ব্যাটারি তুলনা করুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Remove",
+  "bn": "বাদ দিন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Brand",
+  "bn": "ব্র্যান্ড",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Warranty",
+  "bn": "ওয়ারেন্টি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Clear all",
+  "bn": "সব মুছুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Photo {0}",
+  "bn": "ছবি {0}",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Label",
+  "bn": "লেবেল",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Size",
+  "bn": "মাপ",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "In use",
+  "bn": "ব্যবহারে",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Close-up",
+  "bn": "কাছ থেকে",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Product photos",
+  "bn": "পণ্যের ছবি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Enlarge: {0}",
+  "bn": "বড় করে দেখুন: {0}",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Previous photo",
+  "bn": "আগের ছবি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Next photo",
+  "bn": "পরের ছবি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Show: {0}",
+  "bn": "দেখুন: {0}",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Product video",
+  "bn": "পণ্যের ভিডিও",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Sample item with a stock photo. The real product, its brand and its colour will look different.",
+  "bn": "এটি নমুনা পণ্যের স্টক ছবি। আসল পণ্য, ব্র্যান্ড ও রঙ দেখতে ভিন্ন হবে।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Capacity",
+  "bn": "ক্যাপাসিটি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "No reviews yet. Used this product? Write the first one.",
+  "bn": "এখনও রিভিউ নেই। পণ্যটি ব্যবহার করেছেন? প্রথম রিভিউটি লিখুন।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Rating",
+  "bn": "রেটিং",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Name",
+  "bn": "নাম",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Your review",
+  "bn": "আপনার রিভিউ",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Send review",
+  "bn": "রিভিউ পাঠান",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Thank you. We read each review before it appears here.",
+  "bn": "ধন্যবাদ। আমরা পড়ে দেখার পর রিভিউটি এখানে দেখা যাবে।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Only {0} left",
+  "bn": "মাত্র {0}টি আছে",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "In stock",
+  "bn": "স্টকে আছে",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "In compare",
+  "bn": "তুলনায় আছে",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Colour",
+  "bn": "রঙ",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "RAM / storage",
+  "bn": "র‍্যাম / স্টোরেজ",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Buy now",
+  "bn": "এখনই কিনুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Ask a question",
+  "bn": "প্রশ্ন করুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Ask about this product",
+  "bn": "পণ্যটি সম্পর্কে জানুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Battery delivery confirmed by phone",
+  "bn": "ব্যাটারি ডেলিভারি ফোনে নিশ্চিত করা হয়",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Battery delivery {0}",
+  "bn": "ব্যাটারি ডেলিভারি {0}",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Delivery from {0}",
+  "bn": "ডেলিভারি {0} থেকে",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Ask about EMI for this product",
+  "bn": "এই পণ্যের কিস্তি সম্পর্কে জানুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Fill in the request form",
+  "bn": "অনুরোধ ফর্ম পূরণ করুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Battery request form",
+  "bn": "ব্যাটারি অনুরোধ ফর্ম",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "In stock at {0}",
+  "bn": "স্টকে আছে: {0}",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Description",
+  "bn": "বিবরণ",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Delivery & payment",
+  "bn": "ডেলিভারি ও পেমেন্ট",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Our team confirms battery delivery and its charge by phone.",
+  "bn": "ব্যাটারি ডেলিভারি ও চার্জ আমাদের টিম ফোনে নিশ্চিত করে।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Delivery {0} in Dhaka, {1} elsewhere",
+  "bn": "ডেলিভারি ঢাকায় {0}, ঢাকার বাইরে {1}",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Want to pay in instalments?",
+  "bn": "কিস্তিতে কিনতে চান?",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Request EMI",
+  "bn": "EMI অনুরোধ করুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Warranty & returns",
+  "bn": "ওয়ারেন্টি ও রিটার্ন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Warranty terms",
+  "bn": "ওয়ারেন্টির শর্ত",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Returns & refunds",
+  "bn": "রিটার্ন ও রিফান্ড",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Register a product",
+  "bn": "পণ্য রেজিস্টার করুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Specifications",
+  "bn": "স্পেসিফিকেশন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Reviews",
+  "bn": "রিভিউ",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "You may also like",
+  "bn": "আরও দেখতে পারেন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "You looked at",
+  "bn": "আপনি দেখেছেন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Results for “{0}”",
+  "bn": "“{0}” এর ফলাফল",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Offers",
+  "bn": "অফার",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Category",
+  "bn": "ক্যাটাগরি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Price",
+  "bn": "দাম",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Lowest price",
+  "bn": "সর্বনিম্ন দাম",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Highest price",
+  "bn": "সর্বোচ্চ দাম",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "In stock only",
+  "bn": "শুধু স্টকে থাকা পণ্য",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Everything with a reduced price right now.",
+  "bn": "এখন যেসব পণ্যে ছাড় চলছে।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Batteries, phones, audio and accessories in one place.",
+  "bn": "ব্যাটারি, ফোন, অডিও ও এক্সেসরিজ এক জায়গায়।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Brands",
+  "bn": "ব্র্যান্ড",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "All",
+  "bn": "সব",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Categories",
+  "bn": "ক্যাটাগরি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Filters",
+  "bn": "ফিল্টার",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Filter",
+  "bn": "ফিল্টার",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Sort by",
+  "bn": "সাজান",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Price: low to high",
+  "bn": "দাম: কম থেকে বেশি",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Price: high to low",
+  "bn": "দাম: বেশি থেকে কম",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Remove filter {0}",
+  "bn": "{0} ফিল্টার বাদ দিন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Nothing matches",
+  "bn": "মিলে এমন পণ্য নেই",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Check the spelling, or search by voltage, brand or type.",
+  "bn": "বানান দেখুন, অথবা ভোল্টেজ, ব্র্যান্ড বা ধরন লিখে খুঁজুন।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Remove a filter or widen the price range.",
+  "bn": "কোনো ফিল্টার বাদ দিন বা দামের সীমা বাড়ান।",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Show all products",
+  "bn": "সব পণ্য দেখান",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Showing {0} of {1}",
+  "bn": "{1}টির মধ্যে {0}টি দেখানো হচ্ছে",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Show more",
+  "bn": "আরও দেখুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Show {0} products",
+  "bn": "{0}টি পণ্য দেখুন",
+  "group": "Shop and product pages"
+ },
+ {
+  "en": "Decrease quantity",
+  "bn": "পরিমাণ কমান",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Increase quantity",
+  "bn": "পরিমাণ বাড়ান",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Your cart is empty",
+  "bn": "আপনার কার্ট খালি",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Pick a battery or browse the full range.",
+  "bn": "একটি ব্যাটারি বেছে নিন অথবা সব পণ্য দেখুন।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Cart ({0})",
+  "bn": "কার্ট ({0})",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Subtotal",
+  "bn": "মোট",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "View cart",
+  "bn": "কার্ট দেখুন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Checkout",
+  "bn": "চেকআউট",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Discount{0}",
+  "bn": "ছাড়{0}",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "VAT ({0}%)",
+  "bn": "ভ্যাট ({0}%)",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Pickup",
+  "bn": "সংগ্রহ",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Delivery",
+  "bn": "ডেলিভারি",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "From the branch",
+  "bn": "শাখা থেকে",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Shown at checkout",
+  "bn": "চেকআউটে দেখানো হবে",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "battery: by phone",
+  "bn": "ব্যাটারি: ফোনে জানানো হবে",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Total",
+  "bn": "সর্বমোট",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Advance to confirm the order",
+  "bn": "অর্ডার নিশ্চিত করতে অগ্রিম",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "The battery delivery charge is not in this total. We confirm it with you before dispatch.",
+  "bn": "ব্যাটারির ডেলিভারি চার্জ এই হিসাবে নেই। পাঠানোর আগে আপনাকে জানিয়ে নিশ্চিত করা হবে।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "This code is not active",
+  "bn": "এই কোডটি চালু নেই",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "This code starts later",
+  "bn": "এই কোডটি এখনও শুরু হয়নি",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "This code has been used up",
+  "bn": "এই কোডের সব ব্যবহার শেষ",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "This code does not cover the products in your cart",
+  "bn": "আপনার কার্টের পণ্যে এই কোড চলবে না",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "This code needs an order of {0} or more",
+  "bn": "এই কোডের জন্য কমপক্ষে {0} এর অর্ডার লাগবে",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Remove coupon",
+  "bn": "কুপন বাদ দিন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Coupon code",
+  "bn": "কুপন কোড",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Apply",
+  "bn": "প্রয়োগ",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Cart",
+  "bn": "কার্ট",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Order summary",
+  "bn": "অর্ডারের হিসাব",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Continue shopping",
+  "bn": "আরও কেনাকাটা করুন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Division",
+  "bn": "বিভাগ",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Choose",
+  "bn": "বেছে নিন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "District",
+  "bn": "জেলা",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Choose a division first",
+  "bn": "আগে বিভাগ বেছে নিন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Upazila / area",
+  "bn": "উপজেলা / এলাকা",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Postcode (optional)",
+  "bn": "পোস্টকোড (ঐচ্ছিক)",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "House, road, village",
+  "bn": "বাসা, রোড, গ্রাম",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Recipient, if someone else",
+  "bn": "প্রাপক, অন্য কেউ হলে",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Recipient's mobile",
+  "bn": "প্রাপকের মোবাইল",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Change",
+  "bn": "বদলান",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Request submitted",
+  "bn": "অনুরোধ জমা হয়েছে",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Your reference is {0}. We call you to confirm the battery, the price and how to pay.",
+  "bn": "আপনার রেফারেন্স {0}। ব্যাটারি, দাম ও পেমেন্ট নিশ্চিত করতে আমরা কল করব।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "{0} no longer has enough stock. Change the quantity in your cart.",
+  "bn": "{0} এর স্টক কমে গেছে। কার্টে পরিমাণ কমান।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "The total has changed to {0}. Check the summary, then order again.",
+  "bn": "মোট দাম বদলে {0} হয়েছে। হিসাব দেখে আবার অর্ডার করুন।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Request form",
+  "bn": "অনুরোধ ফর্ম",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Full payment (SSLCommerz)",
+  "bn": "সম্পূর্ণ পেমেন্ট (SSLCommerz)",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "EMI (SSLCommerz)",
+  "bn": "কিস্তি / EMI (SSLCommerz)",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Pay when you collect the product.",
+  "bn": "পণ্য নেওয়ার সময় টাকা দিন।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Pay when the product reaches you.",
+  "bn": "পণ্য হাতে পেয়ে টাকা দিন।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Card, bKash, Nagad or bank, on SSLCommerz's secure page.",
+  "bn": "কার্ড, বিকাশ, নগদ বা ব্যাংক, SSLCommerz এর নিরাপদ পেজে।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Monthly instalments on a bank card. Your bank sets the final terms.",
+  "bn": "ব্যাংক কার্ডে মাসিক কিস্তি। চূড়ান্ত শর্ত আপনার ব্যাংক ঠিক করে।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Pay nothing now. Send a request and we call you.",
+  "bn": "এখন কোনো টাকা নয়। অনুরোধ পাঠান, আমরা কল করব।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Pick up from {0}",
+  "bn": "{0} থেকে সংগ্রহ",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Payment",
+  "bn": "পেমেন্ট",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Review",
+  "bn": "যাচাই",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": ", {0} months",
+  "bn": ", {0} মাস",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Full name",
+  "bn": "পুরো নাম",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Mobile number",
+  "bn": "মোবাইল নম্বর",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Email (optional)",
+  "bn": "ইমেইল (ঐচ্ছিক)",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Continue to delivery",
+  "bn": "ডেলিভারিতে যান",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "How to get it",
+  "bn": "কীভাবে নেবেন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Deliver to my address",
+  "bn": "আমার ঠিকানায় পাঠান",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "I will collect it from a branch",
+  "bn": "শাখা থেকে নিজে নেব",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Branch",
+  "bn": "শাখা",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Order note (optional)",
+  "bn": "অর্ডার নোট (ঐচ্ছিক)",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Continue to payment",
+  "bn": "পেমেন্টে যান",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Payment method",
+  "bn": "পেমেন্ট পদ্ধতি",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Months",
+  "bn": "মাস",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "About, per month",
+  "bn": "প্রতি মাসে আনুমানিক",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Review the order",
+  "bn": "অর্ডার যাচাই করুন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Check the products, address and total. Prices and stock are checked once more when you order.",
+  "bn": "পণ্য, ঠিকানা ও মোট দাম দেখে নিন। অর্ডারের সময় দাম ও স্টক আবার যাচাই হবে।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "A battery order is confirmed after an advance of {0}. We call you about how to pay it.",
+  "bn": "{0} অগ্রিম পেলে ব্যাটারির অর্ডার নিশ্চিত হয়। কীভাবে দেবেন তা আমরা কল করে জানাব।",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Submit request",
+  "bn": "অনুরোধ জমা দিন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Continue to EMI payment",
+  "bn": "EMI পেমেন্টে যান",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Pay {0}",
+  "bn": "{0} পেমেন্ট করুন",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Place order, {0}",
+  "bn": "অর্ডার করুন, {0}",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "By ordering you accept the",
+  "bn": "অর্ডার করলে আপনি মেনে নিচ্ছেন আমাদের",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "terms & conditions",
+  "bn": "শর্তাবলি",
+  "group": "Cart and checkout"
+ },
+ {
+  "en": "Sign in",
+  "bn": "সাইন ইন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Use at least 6 characters",
+  "bn": "কমপক্ষে ৬ অক্ষর দিন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Sign in or register",
+  "bn": "সাইন ইন বা রেজিস্টার",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "One account for your orders, addresses and warranty.",
+  "bn": "অর্ডার, ঠিকানা ও ওয়ারেন্টি সব এক অ্যাকাউন্টে।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "New account",
+  "bn": "নতুন অ্যাকাউন্ট",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Mobile number or email",
+  "bn": "মোবাইল নম্বর বা ইমেইল",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Password",
+  "bn": "পাসওয়ার্ড",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Please wait…",
+  "bn": "অপেক্ষা করুন…",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Forgot your password? Call us and we will set a new one.",
+  "bn": "পাসওয়ার্ড ভুলে গেছেন? কল করুন, আমরা নতুন পাসওয়ার্ড দেব।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Create account",
+  "bn": "অ্যাকাউন্ট খুলুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Password changed",
+  "bn": "পাসওয়ার্ড বদলেছে",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Current password",
+  "bn": "বর্তমান পাসওয়ার্ড",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "New password",
+  "bn": "নতুন পাসওয়ার্ড",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Change password",
+  "bn": "পাসওয়ার্ড বদলান",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Address saved",
+  "bn": "ঠিকানা সেভ হয়েছে",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Change address",
+  "bn": "ঠিকানা বদলান",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Add address",
+  "bn": "ঠিকানা যোগ করুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Label, such as Home or Garage",
+  "bn": "নাম, যেমন বাসা বা গ্যারেজ",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Save address",
+  "bn": "ঠিকানা সেভ করুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "My account",
+  "bn": "আমার অ্যাকাউন্ট",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Profile saved",
+  "bn": "প্রোফাইল সেভ হয়েছে",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "EMI request",
+  "bn": "EMI অনুরোধ",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Warranty registration",
+  "bn": "ওয়ারেন্টি রেজিস্ট্রেশন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Warranty claim",
+  "bn": "ওয়ারেন্টি দাবি",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Hello, {0}",
+  "bn": "স্বাগতম, {0}",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Orders",
+  "bn": "অর্ডার",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Warranty & EMI",
+  "bn": "ওয়ারেন্টি ও EMI",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Addresses",
+  "bn": "ঠিকানা",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Profile",
+  "bn": "প্রোফাইল",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "View",
+  "bn": "দেখুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "No orders yet.",
+  "bn": "এখনও কোনো অর্ডার নেই।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Start shopping",
+  "bn": "কেনাকাটা শুরু করুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Nothing here yet. Register a product to keep its warranty on record.",
+  "bn": "এখনও কিছু নেই। ওয়ারেন্টি রেকর্ডে রাখতে পণ্য রেজিস্টার করুন।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Default",
+  "bn": "ডিফল্ট",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Make default",
+  "bn": "ডিফল্ট করুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Delete address",
+  "bn": "ঠিকানা মুছুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Send me offers by SMS or email",
+  "bn": "SMS বা ইমেইলে অফার পাঠাতে পারেন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Save profile",
+  "bn": "প্রোফাইল সেভ করুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Sign out",
+  "bn": "সাইন আউট",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Tap the heart on any product to keep it here.",
+  "bn": "যেকোনো পণ্যের হার্টে চাপ দিলে সেটি এখানে থাকবে।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "We have your return request and will call you. Questions? {0}",
+  "bn": "রিটার্নের অনুরোধ পেয়েছি, আমরা কল করব। প্রশ্ন থাকলে {0}",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Why do you want to cancel?",
+  "bn": "কেন বাতিল করতে চান?",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Why do you want to return it?",
+  "bn": "কেন ফেরত দিতে চান?",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Cancel this order",
+  "bn": "অর্ডার বাতিল করুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Send return request",
+  "bn": "রিটার্নের অনুরোধ পাঠান",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Keep the order",
+  "bn": "অর্ডার রাখুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Cancel order",
+  "bn": "অর্ডার বাতিল",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Request a return",
+  "bn": "রিটার্নের অনুরোধ",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Deliver to",
+  "bn": "ডেলিভারির ঠিকানা",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Collect from",
+  "bn": "যেখান থেকে নেবেন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Courier",
+  "bn": "কুরিয়ার",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "This order is waiting for your payment of {0}.",
+  "bn": "এই অর্ডারের {0} পেমেন্ট বাকি আছে।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Opening SSLCommerz…",
+  "bn": "SSLCommerz খুলছে…",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Practice payment",
+  "bn": "প্র্যাকটিস পেমেন্ট",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "SSLCommerz's own page opens here once the shop's store ID is connected. No money moves now.",
+  "bn": "দোকানের স্টোর আইডি যুক্ত হলে এখানে SSLCommerz এর আসল পেজ খুলবে। এখন কোনো টাকা কাটা হয় না।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "EMI, {0} months",
+  "bn": "EMI, {0} মাস",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Not now",
+  "bn": "এখন নয়",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Pay (practice)",
+  "bn": "পেমেন্ট করুন (প্র্যাকটিস)",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Order received",
+  "bn": "অর্ডার পাওয়া গেছে",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Payment received. Thank you!",
+  "bn": "পেমেন্ট পেয়েছি। ধন্যবাদ!",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "The payment did not go through. You can try again below.",
+  "bn": "পেমেন্ট হয়নি। নিচে থেকে আবার চেষ্টা করতে পারেন।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "We have your order",
+  "bn": "আপনার অর্ডার পেয়েছি",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Order number",
+  "bn": "অর্ডার নম্বর",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Finish the payment and we will start on it.",
+  "bn": "পেমেন্ট শেষ করলেই আমরা কাজ শুরু করব।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Next, we call {0} to confirm it.",
+  "bn": "এরপর নিশ্চিত করতে আমরা {0} নম্বরে কল করব।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Print invoice",
+  "bn": "ইনভয়েস প্রিন্ট",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Use the order number from your confirmation and the mobile number you ordered with.",
+  "bn": "কনফার্মেশনের অর্ডার নম্বর ও অর্ডারের মোবাইল নম্বর দিন।",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "Find order",
+  "bn": "অর্ডার খুঁজুন",
+  "group": "Sign-in, account and orders"
+ },
+ {
+  "en": "We cannot reach the server. Check your internet and try again.",
+  "bn": "সার্ভারে সংযোগ হচ্ছে না। ইন্টারনেট দেখে আবার চেষ্টা করুন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "The mobile, email or password is wrong",
+  "bn": "মোবাইল, ইমেইল বা পাসওয়ার্ড ভুল",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "This account is switched off. Please contact us.",
+  "bn": "এই অ্যাকাউন্টটি বন্ধ আছে। আমাদের সাথে যোগাযোগ করুন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "An account with this mobile or email already exists. Sign in instead.",
+  "bn": "এই মোবাইল বা ইমেইলে অ্যাকাউন্ট আছে। সাইন ইন করুন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "No order matches this number and mobile. Check both.",
+  "bn": "এই নম্বর ও মোবাইলে কোনো অর্ডার নেই। দুটোই দেখে নিন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Write a short reason",
+  "bn": "ছোট করে কারণ লিখুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Check the delivery address or branch",
+  "bn": "ডেলিভারির ঠিকানা বা শাখা দেখে নিন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Check your name, mobile and email",
+  "bn": "নাম, মোবাইল ও ইমেইল দেখে নিন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Choose another way to pay",
+  "bn": "অন্য পেমেন্ট পদ্ধতি বেছে নিন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "A product in your cart is no longer sold. Check your cart.",
+  "bn": "কার্টের একটি পণ্য আর বিক্রি হচ্ছে না। কার্ট দেখে নিন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Too many tries. Wait a minute, then try again.",
+  "bn": "অনেকবার চেষ্টা হয়েছে। এক মিনিট পর আবার চেষ্টা করুন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Fill in this field",
+  "bn": "এই ঘরটি পূরণ করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Enter an 11-digit mobile number, like 01711000000",
+  "bn": "১১ সংখ্যার মোবাইল নম্বর দিন, যেমন 01711000000",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Check the email address",
+  "bn": "ইমেইল ঠিকানাটি দেখে নিন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Enter a number from 1 to 999",
+  "bn": "১ থেকে ৯৯৯ এর মধ্যে সংখ্যা দিন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Your reference is {0}. We will call you.",
+  "bn": "আপনার রেফারেন্স {0}। আমরা কল করব।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "District and area",
+  "bn": "জেলা ও এলাকা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Quantity",
+  "bn": "পরিমাণ",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Notes (optional)",
+  "bn": "নোট (ঐচ্ছিক)",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "I want to know about {0}.",
+  "bn": "{0} সম্পর্কে জানতে চাই।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Message sent",
+  "bn": "মেসেজ পাঠানো হয়েছে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Send another",
+  "bn": "আরেকটি পাঠান",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Message",
+  "bn": "মেসেজ",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Send message",
+  "bn": "মেসেজ পাঠান",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Choose a brand to see its products.",
+  "bn": "পণ্য দেখতে একটি ব্র্যান্ড বেছে নিন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Branches",
+  "bn": "শাখা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Visit us, or call before you come to check stock.",
+  "bn": "আমাদের কাছে আসুন, অথবা আসার আগে কল করে স্টক জেনে নিন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Directions",
+  "bn": "পথ দেখুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Call",
+  "bn": "কল করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "More branches are on the way",
+  "bn": "আরও শাখা আসছে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Addresses appear here as soon as they are confirmed.",
+  "bn": "ঠিকানা নিশ্চিত হলেই এখানে দেখা যাবে।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "About MyPower",
+  "bn": "আমাদের কথা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "See the batteries",
+  "bn": "ব্যাটারি দেখুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Contact us",
+  "bn": "যোগাযোগ করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Three batteries, drawn to scale",
+  "bn": "তিনটি ব্যাটারি, আসল মাপের অনুপাতে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Call, message or write. A person answers.",
+  "bn": "কল করুন, মেসেজ দিন বা লিখুন। একজন মানুষই উত্তর দেবেন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Call us",
+  "bn": "কল করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Send a message",
+  "bn": "মেসেজ পাঠান",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Email",
+  "bn": "ইমেইল",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Visit us",
+  "bn": "আমাদের ঠিকানা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Open",
+  "bn": "খোলা থাকে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "FAQs",
+  "bn": "সাধারণ প্রশ্ন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Common questions",
+  "bn": "সাধারণ প্রশ্ন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Search questions",
+  "bn": "প্রশ্ন খুঁজুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "No question matches.",
+  "bn": "মিলে এমন প্রশ্ন নেই।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Ask us",
+  "bn": "আমাদের জিজ্ঞেস করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Policies",
+  "bn": "নীতিমালা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Draft text for review. MyPower must approve the final wording before launch.",
+  "bn": "পর্যালোচনার জন্য খসড়া। লঞ্চের আগে মাই পাওয়ার চূড়ান্ত লেখা অনুমোদন করবে।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Sample products use stock photos. The item you receive may look different.",
+  "bn": "নমুনা পণ্যে স্টক ছবি ব্যবহার করা হয়েছে। আসল পণ্য দেখতে ভিন্ন হতে পারে।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Photos were cropped, resized or had their background removed. Other stock photos are from Unsplash.",
+  "bn": "ছবিগুলো ক্রপ ও ছোট করা হয়েছে এবং কিছু ছবির ব্যাকগ্রাউন্ড সরানো হয়েছে। অন্য স্টক ছবিগুলো Unsplash থেকে নেওয়া।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "EMI",
+  "bn": "কিস্তি",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Buy in instalments",
+  "bn": "কিস্তিতে কিনুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Work out a monthly amount, then ask us to call you about it.",
+  "bn": "মাসিক কিস্তি হিসাব করুন, তারপর আমাদের কল করতে বলুন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Product",
+  "bn": "পণ্য",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Down payment",
+  "bn": "ডাউন পেমেন্ট",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Includes an indicative {0}% charge. ",
+  "bn": "আনুমানিক {0}% চার্জসহ। ",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Bank or partner charges are not included. ",
+  "bn": "ব্যাংক বা পার্টনারের চার্জ যোগ করা হয়নি। ",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "The financing partner sets the final terms.",
+  "bn": "চূড়ান্ত শর্ত ফাইন্যান্সিং পার্টনার ঠিক করবে।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "New request",
+  "bn": "নতুন অনুরোধ",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Reference {0}. We call you to discuss documents and terms. This is not an approval.",
+  "bn": "রেফারেন্স {0}। কাগজপত্র ও শর্ত জানাতে আমরা কল করব। এটি অনুমোদন নয়।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Nearest branch (optional)",
+  "bn": "কাছের শাখা (ঐচ্ছিক)",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "How it works",
+  "bn": "যেভাবে হয়",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "You send a request with the product and the months you prefer.",
+  "bn": "পণ্য ও পছন্দের মাস জানিয়ে অনুরোধ পাঠান।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "We call you, explain the terms and list the papers you need.",
+  "bn": "আমরা কল করে শর্ত ও দরকারি কাগজপত্র জানাই।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "The financing partner decides. We tell you the result.",
+  "bn": "সিদ্ধান্ত নেয় ফাইন্যান্সিং পার্টনার। ফল আমরা জানিয়ে দিই।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Partner",
+  "bn": "পার্টনার",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Who can apply",
+  "bn": "কারা আবেদন করতে পারেন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "JPG, PNG or WebP",
+  "bn": "JPG, PNG বা WebP",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "We cannot read that file. Choose a photo.",
+  "bn": "ফাইলটি পড়া যাচ্ছে না। একটি ছবি বেছে নিন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Choose today or an earlier date",
+  "bn": "আজ বা আগের তারিখ দিন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Registration sent",
+  "bn": "রেজিস্ট্রেশন জমা হয়েছে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Register another",
+  "bn": "আরেকটি রেজিস্টার করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Reference {0}. Keep it for any future claim.",
+  "bn": "রেফারেন্স {0}। ভবিষ্যতে দাবির জন্য রেখে দিন।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Serial number",
+  "bn": "সিরিয়াল নম্বর",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Printed on the product label",
+  "bn": "পণ্যের লেবেলে লেখা থাকে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Purchase date",
+  "bn": "কেনার তারিখ",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Invoice number (optional)",
+  "bn": "ইনভয়েস নম্বর (ঐচ্ছিক)",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Bought from (optional)",
+  "bn": "যেখান থেকে কেনা (ঐচ্ছিক)",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "This website",
+  "bn": "এই ওয়েবসাইট",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Another seller",
+  "bn": "অন্য বিক্রেতা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Photo of the invoice (optional)",
+  "bn": "ইনভয়েসের ছবি (ঐচ্ছিক)",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Register product",
+  "bn": "পণ্য রেজিস্টার করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Does not charge",
+  "bn": "চার্জ হয় না",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Backup is low",
+  "bn": "ব্যাকআপ কম",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Does not turn on",
+  "bn": "চালু হয় না",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Physical damage",
+  "bn": "ভাঙা বা ক্ষতিগ্রস্ত",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Something else",
+  "bn": "অন্য সমস্যা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Claim sent",
+  "bn": "দাবি জমা হয়েছে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "New claim",
+  "bn": "নতুন দাবি",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Reference {0}. See its status in your account.",
+  "bn": "রেফারেন্স {0}। অবস্থা দেখুন আপনার অ্যাকাউন্টে।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Registration, invoice or serial number",
+  "bn": "রেজিস্ট্রেশন, ইনভয়েস বা সিরিয়াল নম্বর",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Problem",
+  "bn": "সমস্যা",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "What happened?",
+  "bn": "কী হয়েছে?",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Photo of the problem (optional)",
+  "bn": "সমস্যার ছবি (ঐচ্ছিক)",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Send claim",
+  "bn": "দাবি পাঠান",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Warranty & support",
+  "bn": "ওয়ারেন্টি ও সাপোর্ট",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Make a claim",
+  "bn": "দাবি করুন",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "What is covered",
+  "bn": "কী কী পাওয়া যাবে",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Register your product, or tell us about a problem.",
+  "bn": "পণ্য রেজিস্টার করুন, অথবা সমস্যা জানান।",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "Full warranty terms",
+  "bn": "ওয়ারেন্টির সব শর্ত",
+  "group": "EMI, warranty, contact and forms"
+ },
+ {
+  "en": "New",
+  "bn": "নতুন",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Confirmed",
+  "bn": "নিশ্চিত",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Processing",
+  "bn": "প্রস্তুত হচ্ছে",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Ready to send",
+  "bn": "পাঠানোর জন্য প্রস্তুত",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Shipped",
+  "bn": "পাঠানো হয়েছে",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Delivered",
+  "bn": "ডেলিভারি সম্পন্ন",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Ready for pickup",
+  "bn": "সংগ্রহের জন্য প্রস্তুত",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Picked up",
+  "bn": "সংগ্রহ করা হয়েছে",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Cancelled",
+  "bn": "বাতিল",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Return requested",
+  "bn": "রিটার্নের অনুরোধ",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Returned",
+  "bn": "ফেরত এসেছে",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Not paid yet",
+  "bn": "এখনও পরিশোধ হয়নি",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Partly paid",
+  "bn": "আংশিক পরিশোধিত",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Paid",
+  "bn": "পরিশোধিত",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Partly refunded",
+  "bn": "আংশিক ফেরত",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Refunded",
+  "bn": "টাকা ফেরত দেওয়া হয়েছে",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "SSLCommerz",
+  "bn": "SSLCommerz",
+  "group": "Order and payment status"
+ },
+ {
+  "en": "Add",
+  "bn": "যোগ করুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Sold out",
+  "bn": "স্টক শেষ",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Something went wrong. Please try again.",
+  "bn": "একটি সমস্যা হয়েছে। আবার চেষ্টা করুন।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Help me choose a battery",
+  "bn": "ব্যাটারি বাছতে সাহায্য করুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Headphones under ৳3,000",
+  "bn": "৩০০০ টাকার মধ্যে হেডফোন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "What is the warranty?",
+  "bn": "ওয়ারেন্টি কত দিনের?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Can I pay in instalments?",
+  "bn": "কিস্তিতে কেনা যাবে?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Ask the shop assistant",
+  "bn": "শপ অ্যাসিস্ট্যান্টকে জিজ্ঞেস করুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Shop assistant",
+  "bn": "শপ অ্যাসিস্ট্যান্ট",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "MyPower assistant",
+  "bn": "মাই পাওয়ার অ্যাসিস্ট্যান্ট",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Demo. Answers from shop data.",
+  "bn": "ডেমো। শপের তথ্য থেকে উত্তর দেয়।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Start again",
+  "bn": "নতুন করে শুরু করুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Close",
+  "bn": "বন্ধ করুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Hello! I can find a product, help you choose a battery, or explain delivery and warranty.",
+  "bn": "আসসালামু আলাইকুম! পণ্য খুঁজতে, ব্যাটারি বাছতে, বা ডেলিভারি ও ওয়ারেন্টি নিয়ে সাহায্য করতে পারি।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "People often ask",
+  "bn": "অনেকে যা জানতে চান",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Sample items: names, specs and prices are placeholders.",
+  "bn": "নমুনা পণ্য: নাম, স্পেসিফিকেশন ও দাম চূড়ান্ত নয়।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Writing an answer",
+  "bn": "উত্তর লেখা হচ্ছে",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Your question",
+  "bn": "আপনার প্রশ্ন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Ask about a product or an order",
+  "bn": "পণ্য বা অর্ডার নিয়ে জিজ্ঞেস করুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Send",
+  "bn": "পাঠান",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Compare the batteries",
+  "bn": "ব্যাটারিগুলোর তুলনা করুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "How much is delivery?",
+  "bn": "ডেলিভারি চার্জ কত?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "How long does charging take?",
+  "bn": "চার্জ হতে কত সময় লাগে?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Show me phones",
+  "bn": "মোবাইল ফোন দেখান",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Call {0}",
+  "bn": "কল করুন {0}",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Hello! I can help you choose a battery, find a product, or explain warranty, delivery and instalments. What do you need?",
+  "bn": "আসসালামু আলাইকুম! ব্যাটারি বাছাই, পণ্য খোঁজা, ওয়ারেন্টি, ডেলিভারি বা কিস্তি নিয়ে সাহায্য করতে পারি। কী জানতে চান?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "You are welcome. Anything else?",
+  "bn": "আপনাকেও ধন্যবাদ। আর কিছু জানতে চান?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Which one should I add? Use the button under the product you want.",
+  "bn": "কোনটি যোগ করব? পছন্দের পণ্যের নিচের বোতামটি চাপুন।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Enter your order number and the mobile number you ordered with on the tracking page. I cannot open orders here, to keep them private.",
+  "bn": "ট্র্যাকিং পেজে অর্ডার নম্বর ও যে মোবাইল নম্বরে অর্ডার করেছেন সেটি দিন। গোপনীয়তার জন্য আমি এখানে অর্ডার দেখাতে পারি না।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Our team is on {0}. The head office is at {1}.",
+  "bn": "আমাদের টিমের নম্বর {0}। হেড অফিস: {2}।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Yes, you can ask for instalments. Work out a monthly amount in the calculator, then send a request and we will call you. The financing partner sets the final terms.",
+  "bn": "হ্যাঁ, কিস্তির জন্য অনুরোধ করা যায়। ক্যালকুলেটরে মাসিক হিসাব দেখে অনুরোধ পাঠান, আমরা কল করব। চূড়ান্ত শর্ত ঠিক করে ফাইন্যান্সিং পার্টনার।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Open the EMI calculator",
+  "bn": "EMI ক্যালকুলেটর খুলুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "For the {0}: {1} down (20%), then about {2} a month for 6 months. {3} The financing partner sets the final terms.",
+  "bn": "{4}: ডাউন পেমেন্ট {1} (20%), তারপর ৬ মাস প্রতি মাসে আনুমানিক {2}। {5} চূড়ান্ত শর্ত ঠিক করে ফাইন্যান্সিং পার্টনার।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Change the amounts",
+  "bn": "হিসাব বদলান",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "MyPower batteries carry 30 months guarantee plus 20 months warranty. For other products it depends on the item. You can register a product or make a claim online.",
+  "bn": "মাই পাওয়ার ব্যাটারিতে ৩০ মাস গ্যারান্টি ও ২০ মাস ওয়ারেন্টি। অন্য পণ্যে তা পণ্যভেদে আলাদা। অনলাইনেই পণ্য রেজিস্টার বা দাবি করা যায়।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Our returns page explains when you can return a product and how refunds work.",
+  "bn": "কখন পণ্য ফেরত দেওয়া যায় এবং রিফান্ড কীভাবে হয়, তা রিটার্ন পেজে লেখা আছে।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Delivery is {0} in Dhaka and {1} elsewhere. {2}",
+  "bn": "ডেলিভারি চার্জ ঢাকায় {0}, ঢাকার বাইরে {1}। {3}",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Delivery policy",
+  "bn": "ডেলিভারি নীতি",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "cash on delivery (not for batteries)",
+  "bn": "ক্যাশ অন ডেলিভারি (ব্যাটারি ছাড়া)",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "EMI for batteries",
+  "bn": "ব্যাটারির জন্য কিস্তি",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "At checkout you can choose: {0}.",
+  "bn": "চেকআউটে বেছে নিতে পারেন: {0}।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "I do not have a confirmed figure for that, so I will not guess. Our team can answer for your easy-bike.",
+  "bn": "এ বিষয়ে নিশ্চিত তথ্য আমার কাছে নেই, তাই অনুমান করছি না। আপনার ইজি বাইকের জন্য আমাদের টিম সঠিক উত্তর দিতে পারবে।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "On a 30A charger:",
+  "bn": "30A চার্জারে:",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "about {0} hours",
+  "bn": "প্রায় {0} ঘণ্টা",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "The three batteries side by side:",
+  "bn": "তিনটি ব্যাটারি পাশাপাশি:",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "\nMatch the voltage to your motor controller first.",
+  "bn": "\nপ্রথমে কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "We do not list a {0}V battery. Ours are {1}, and voltages are not interchangeable. Please check with our team before you buy.",
+  "bn": "{0}V ব্যাটারি আমাদের তালিকায় নেই। আমাদের আছে {2}, এবং এক ভোল্টেজের বদলে অন্যটি ব্যবহার করা যায় না। কেনার আগে আমাদের টিমের সাথে কথা বলুন।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "The {0} stores {1} kWh, weighs {2} kg and is {3} mm long. It costs {4}. Check that your controller is rated {5}V and the battery bay is long enough.",
+  "bn": "{6}: শক্তি {1} kWh, ওজন {2} kg, দৈর্ঘ্য {3} মিমি, দাম {4}। কন্ট্রোলার {5}V কি না এবং ব্যাটারি রাখার জায়গা যথেষ্ট কি না দেখে নিন।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "For a {0}V controller there are {1} choices. {2}Ah costs less and is lighter. {3}Ah stores more energy but is {4} mm long, so measure the battery bay.",
+  "bn": "{0}V কন্ট্রোলারের জন্য {1}টি ব্যাটারি আছে। {2}Ah দামে কম ও হালকা। {3}Ah বেশি শক্তি জমা রাখে, তবে দৈর্ঘ্য {4} মিমি, তাই জায়গা মেপে নিন।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Start with the voltage on your easy-bike's motor controller. Which one is it?",
+  "bn": "প্রথমে আপনার ইজি বাইকের কন্ট্রোলারে লেখা ভোল্টেজ দেখুন। সেটি কত?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "I am not sure",
+  "bn": "নিশ্চিত নই",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "No problem. The rating is printed on the motor controller or the old battery's label. You can also send us a photo on WhatsApp and we will check it with you.",
+  "bn": "সমস্যা নেই। কন্ট্রোলার বা পুরোনো ব্যাটারির লেবেলে ভোল্টেজ লেখা থাকে। চাইলে WhatsApp-এ ছবি পাঠান, আমরা মিলিয়ে দেব।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "We do not list {0} right now.{1}",
+  "bn": "{0} এখন আমাদের শপে নেই।{2}",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Here is what fits within {0}:",
+  "bn": "{0} এর মধ্যে যা আছে:",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "I found one, at {0}:",
+  "bn": "একটি পণ্য পেয়েছি, দাম {0}:",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "I found {0} for you, from {1}:",
+  "bn": "{0}টি পণ্য পেয়েছি, দাম শুরু {1} থেকে:",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "See all",
+  "bn": "সব দেখুন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Nothing is under {0}. The lowest price is {1}:",
+  "bn": "{0} এর মধ্যে কিছু নেই। সবচেয়ে কম দাম {1}:",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "We have nothing like that in the shop right now.",
+  "bn": "এ রকম কোনো পণ্য এখন শপে নেই।",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "More questions",
+  "bn": "আরও প্রশ্ন",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "Is this what you are looking for?",
+  "bn": "এগুলোর কোনোটি খুঁজছেন?",
+  "group": "Shop assistant"
+ },
+ {
+  "en": "I do not know that one. I can help with products, prices, warranty, delivery and instalments, or you can ask our team.",
+  "bn": "এটির উত্তর আমার জানা নেই। পণ্য, দাম, ওয়ারেন্টি, ডেলিভারি ও কিস্তি নিয়ে সাহায্য করতে পারি, অথবা আমাদের টিমকে জিজ্ঞেস করুন।",
+  "group": "Shop assistant"
+ }
+]

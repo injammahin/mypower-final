@@ -1,0 +1,3075 @@
+{
+ "madeAt": "2026-12-29T04:05:15.533Z",
+ "settings": {
+  "settings": {
+   "searchConsole": "",
+   "phone": "01711-355143",
+   "email": "info@mypowerbd.com",
+   "address": {
+    "en": "House 117, Road 9/A, Dhanmondi, Dhaka, Bangladesh",
+    "bn": "হাউস ১১৭, রোড ৯/এ, ধানমন্ডি, ঢাকা, বাংলাদেশ"
+   },
+   "notice": {
+    "en": "Message or call us today for the best deal",
+    "bn": "সেরা ডিল পেতে আজই মেসেজ করুন"
+   },
+   "feeDhaka": 80,
+   "feeOutside": 150,
+   "feeBattery": "",
+   "payCod": true,
+   "payOnline": true,
+   "payEmi": true,
+   "emiCharge": 0,
+   "emiPartner": {
+    "en": "",
+    "bn": ""
+   },
+   "emiNotes": {
+    "en": "",
+    "bn": ""
+   },
+   "emiMonths": "3, 6, 9, 12",
+   "lowStock": 5,
+   "batteryAdvance": "",
+   "vat": "",
+   "pickup": false,
+   "orderPrefix": "MP",
+   "maxCompare": 4,
+   "hours": {
+    "en": "",
+    "bn": ""
+   },
+   "social": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": "",
+    "tiktok": ""
+   },
+   "ga4": "",
+   "pixel": "",
+   "siteName": {
+    "en": "MyPower Technology",
+    "bn": "মাই পাওয়ার টেকনোলজি"
+   },
+   "assistant": true,
+   "whatsapp": true
+  },
+  "home": {
+   "line1": {
+    "en": "More power.",
+    "bn": "আরও শক্তি।"
+   },
+   "line2": {
+    "en": "More rides.",
+    "bn": "আরও রাইড।"
+   },
+   "line3": {
+    "en": "More income.",
+    "bn": "আরও আয়।"
+   },
+   "intro": {
+    "en": "Lithium batteries for easy-bikes. Choose a model and see its real size.",
+    "bn": "ইজি বাইকের জন্য শক্তিশালী লিথিয়াম ব্যাটারি। মডেল বেছে নিন, আসল মাপ দেখুন।"
+   },
+   "sections": [
+    {
+     "id": "hero",
+     "on": true
+    },
+    {
+     "id": "assurance",
+     "on": true
+    },
+    {
+     "id": "categories",
+     "on": true
+    },
+    {
+     "id": "range",
+     "on": true
+    },
+    {
+     "id": "simulator",
+     "on": true
+    },
+    {
+     "id": "featured",
+     "on": true
+    },
+    {
+     "id": "banners",
+     "on": true
+    },
+    {
+     "id": "brands",
+     "on": true
+    },
+    {
+     "id": "reviews",
+     "on": true
+    },
+    {
+     "id": "faq",
+     "on": true
+    }
+   ]
+  },
+  "seo": {},
+  "texts": {},
+  "images": {},
+  "credits": [
+   {
+    "id": "c1",
+    "title": "Toto Rickshaw, Howrah",
+    "by": "Biswarup Ganguly",
+    "link": "https://commons.wikimedia.org/w/index.php?curid=33437871",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+   },
+   {
+    "id": "c2",
+    "title": "Portable power bank",
+    "by": "androidPT.Oficial",
+    "link": "https://www.flickr.com/photos/123670378@N02/14110619209",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+   }
+  ],
+  "swatches": {
+   "Midnight": {
+    "hex": "#16263a",
+    "bn": "মিডনাইট"
+   },
+   "Glacier": {
+    "hex": "#8fc7e6",
+    "bn": "গ্লেসিয়ার"
+   },
+   "Teal": {
+    "hex": "#1a9aa8",
+    "bn": "টিল"
+   },
+   "Pearl": {
+    "hex": "#e8edf2",
+    "bn": "পার্ল"
+   },
+   "Sunbeam": {
+    "hex": "#f3c63a",
+    "bn": "সানবিম"
+   }
+  },
+  "menus": {
+   "header": [
+    {
+     "id": "offers",
+     "to": "/offers",
+     "label": {
+      "en": "Offers",
+      "bn": "অফার"
+     }
+    },
+    {
+     "id": "brands",
+     "to": "/brands",
+     "label": {
+      "en": "Brands",
+      "bn": "ব্র্যান্ড"
+     }
+    },
+    {
+     "id": "emi",
+     "to": "/emi",
+     "label": {
+      "en": "EMI",
+      "bn": "কিস্তি"
+     }
+    },
+    {
+     "id": "support",
+     "to": "/support",
+     "label": {
+      "en": "Support",
+      "bn": "সাপোর্ট"
+     }
+    },
+    {
+     "id": "branches",
+     "to": "/branches",
+     "label": {
+      "en": "Branches",
+      "bn": "শাখা"
+     }
+    }
+   ],
+   "shop": [
+    {
+     "id": "offers",
+     "to": "/offers",
+     "label": {
+      "en": "Offers",
+      "bn": "অফার"
+     }
+    },
+    {
+     "id": "brands",
+     "to": "/brands",
+     "label": {
+      "en": "Brands",
+      "bn": "ব্র্যান্ড"
+     }
+    }
+   ],
+   "help": [
+    {
+     "id": "track",
+     "to": "/track",
+     "label": {
+      "en": "Track order",
+      "bn": "অর্ডার ট্র্যাক"
+     }
+    },
+    {
+     "id": "support",
+     "to": "/support",
+     "label": {
+      "en": "Warranty & support",
+      "bn": "ওয়ারেন্টি ও সাপোর্ট"
+     }
+    },
+    {
+     "id": "emi",
+     "to": "/emi",
+     "label": {
+      "en": "EMI",
+      "bn": "কিস্তি"
+     }
+    },
+    {
+     "id": "faq",
+     "to": "/faq",
+     "label": {
+      "en": "FAQs",
+      "bn": "সাধারণ প্রশ্ন"
+     }
+    },
+    {
+     "id": "contact",
+     "to": "/contact",
+     "label": {
+      "en": "Contact",
+      "bn": "যোগাযোগ"
+     }
+    }
+   ],
+   "company": [
+    {
+     "id": "about",
+     "to": "/about",
+     "label": {
+      "en": "About MyPower",
+      "bn": "আমাদের কথা"
+     }
+    },
+    {
+     "id": "branches",
+     "to": "/branches",
+     "label": {
+      "en": "Branches",
+      "bn": "শাখা"
+     }
+    }
+   ]
+  },
+  "about": {
+   "title": {
+    "en": "Power for the people who keep Bangladesh moving",
+    "bn": "যারা বাংলাদেশকে সচল রাখেন, তাদের জন্য শক্তি"
+   },
+   "left": {
+    "en": "<p>An easy-bike driver earns by the trip, so a battery is a working tool. MyPower Technology sells LiFePO₄ lithium packs for easy-bikes and shows the numbers that matter: voltage, capacity, energy, size and weight.</p>",
+    "bn": "<p>ইজি বাইক চালকের আয় হয় প্রতি ট্রিপে, তাই ব্যাটারি তার কাজের হাতিয়ার। মাই পাওয়ার টেকনোলজি ইজি বাইকের জন্য LiFePO₄ লিথিয়াম ব্যাটারি বিক্রি করে এবং দরকারি সব তথ্য পরিষ্কার জানায়: ভোল্টেজ, ক্যাপাসিটি, শক্তি, মাপ ও ওজন।</p>"
+   },
+   "right": {
+    "en": "<p>We also sell mobile phones, audio, smartwatches and accessories, online and from our Dhaka head office.</p>",
+    "bn": "<p>আমরা মোবাইল ফোন, অডিও, স্মার্টওয়াচ ও এক্সেসরিজও বিক্রি করি, অনলাইনে এবং ঢাকার হেড অফিস থেকে।</p>"
+   }
+  }
+ },
+ "lists": {
+  "categories": [
+   {
+    "id": "lithium-batteries",
+    "slug": "lithium-batteries",
+    "parent": null,
+    "order": 1,
+    "active": true,
+    "name": {
+     "en": "Lithium batteries",
+     "bn": "লিথিয়াম ব্যাটারি"
+    },
+    "intro": {
+     "en": "LiFePO₄ packs for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য LiFePO₄ ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "image": null,
+    "specs": [
+     {
+      "key": "voltage",
+      "label": {
+       "en": "Nominal voltage",
+       "bn": "নমিনাল ভোল্টেজ"
+      },
+      "filter": true,
+      "required": true
+     },
+     {
+      "key": "capacity",
+      "label": {
+       "en": "Capacity",
+       "bn": "ক্যাপাসিটি"
+      },
+      "filter": true,
+      "required": true
+     },
+     {
+      "key": "energy",
+      "label": {
+       "en": "Energy",
+       "bn": "মোট শক্তি"
+      },
+      "required": true
+     },
+     {
+      "key": "cell",
+      "label": {
+       "en": "Cell type",
+       "bn": "সেল টাইপ"
+      }
+     },
+     {
+      "key": "fullCharge",
+      "label": {
+       "en": "Full charge voltage",
+       "bn": "ফুল চার্জ ভোল্টেজ"
+      }
+     },
+     {
+      "key": "cutoff",
+      "label": {
+       "en": "Discharge cut-off voltage",
+       "bn": "ডিসচার্জ কাট-অফ ভোল্টেজ"
+      }
+     },
+     {
+      "key": "mode",
+      "label": {
+       "en": "Charging mode",
+       "bn": "চার্জিং মোড"
+      }
+     },
+     {
+      "key": "chargeTime",
+      "label": {
+       "en": "Charging time (30A charger)",
+       "bn": "চার্জিং সময় (30A চার্জারে)"
+      }
+     },
+     {
+      "key": "bms",
+      "label": {
+       "en": "Protection",
+       "bn": "সুরক্ষা ব্যবস্থা"
+      }
+     },
+     {
+      "key": "size",
+      "label": {
+       "en": "Size, approx. (L × W × H)",
+       "bn": "মাপ, আনুমানিক (দৈর্ঘ্য × প্রস্থ × উচ্চতা)"
+      }
+     },
+     {
+      "key": "weight",
+      "label": {
+       "en": "Weight (approx.)",
+       "bn": "ওজন (আনুমানিক)"
+      }
+     },
+     {
+      "key": "temp",
+      "label": {
+       "en": "Temperature",
+       "bn": "তাপমাত্রা"
+      }
+     }
+    ]
+   },
+   {
+    "id": "battery-a-company",
+    "slug": "battery-a-company",
+    "parent": "lithium-batteries",
+    "order": 1,
+    "active": true,
+    "name": {
+     "en": "A Company",
+     "bn": "A কোম্পানি"
+    },
+    "intro": {
+     "en": "LiFePO₄ packs for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য LiFePO₄ ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "battery-b-company",
+    "slug": "battery-b-company",
+    "parent": "lithium-batteries",
+    "order": 2,
+    "active": true,
+    "name": {
+     "en": "B Company",
+     "bn": "B কোম্পানি"
+    },
+    "intro": {
+     "en": "LiFePO₄ packs for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য LiFePO₄ ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "battery-c-company",
+    "slug": "battery-c-company",
+    "parent": "lithium-batteries",
+    "order": 3,
+    "active": true,
+    "name": {
+     "en": "C Company",
+     "bn": "C কোম্পানি"
+    },
+    "intro": {
+     "en": "LiFePO₄ packs for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য LiFePO₄ ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "mobile-phones",
+    "slug": "mobile-phones",
+    "parent": null,
+    "order": 2,
+    "active": true,
+    "name": {
+     "en": "Mobile phones",
+     "bn": "মোবাইল ফোন"
+    },
+    "intro": {
+     "en": "Smartphones with storage and colour options.",
+     "bn": "স্টোরেজ ও রঙের অপশনসহ স্মার্টফোন।"
+    },
+    "image": null,
+    "specs": [
+     {
+      "key": "network",
+      "label": {
+       "en": "Network",
+       "bn": "নেটওয়ার্ক"
+      },
+      "filter": true,
+      "required": true
+     },
+     {
+      "key": "display",
+      "label": {
+       "en": "Display",
+       "bn": "ডিসপ্লে"
+      },
+      "required": true
+     },
+     {
+      "key": "chipset",
+      "label": {
+       "en": "Chipset",
+       "bn": "চিপসেট"
+      }
+     },
+     {
+      "key": "camera",
+      "label": {
+       "en": "Main camera",
+       "bn": "মূল ক্যামেরা"
+      }
+     },
+     {
+      "key": "battery",
+      "label": {
+       "en": "Battery",
+       "bn": "ব্যাটারি"
+      }
+     },
+     {
+      "key": "charging",
+      "label": {
+       "en": "Charging",
+       "bn": "চার্জিং"
+      }
+     },
+     {
+      "key": "os",
+      "label": {
+       "en": "Software",
+       "bn": "সফটওয়্যার"
+      }
+     }
+    ]
+   },
+   {
+    "id": "audio",
+    "slug": "audio",
+    "parent": null,
+    "order": 3,
+    "active": true,
+    "name": {
+     "en": "Headphones & earbuds",
+     "bn": "হেডফোন ও ইয়ারবাড"
+    },
+    "intro": {
+     "en": "Wireless sound for calls and music.",
+     "bn": "কল ও গানের জন্য ওয়্যারলেস সাউন্ড।"
+    },
+    "image": null,
+    "specs": [
+     {
+      "key": "type",
+      "label": {
+       "en": "Type",
+       "bn": "ধরন"
+      },
+      "filter": true,
+      "required": true
+     },
+     {
+      "key": "connectivity",
+      "label": {
+       "en": "Connection",
+       "bn": "কানেকশন"
+      },
+      "filter": true,
+      "required": true
+     },
+     {
+      "key": "anc",
+      "label": {
+       "en": "Noise cancelling",
+       "bn": "নয়েজ ক্যান্সেলিং"
+      },
+      "filter": true
+     },
+     {
+      "key": "mic",
+      "label": {
+       "en": "Microphone",
+       "bn": "মাইক্রোফোন"
+      }
+     },
+     {
+      "key": "playtime",
+      "label": {
+       "en": "Playtime",
+       "bn": "প্লেটাইম"
+      }
+     },
+     {
+      "key": "port",
+      "label": {
+       "en": "Charging port",
+       "bn": "চার্জিং পোর্ট"
+      }
+     }
+    ]
+   },
+   {
+    "id": "smartwatches",
+    "slug": "smartwatches",
+    "parent": null,
+    "order": 4,
+    "active": true,
+    "name": {
+     "en": "Smartwatches",
+     "bn": "স্মার্টওয়াচ"
+    },
+    "intro": {
+     "en": "Time, calls and activity on your wrist.",
+     "bn": "কব্জিতেই সময়, কল ও অ্যাক্টিভিটি।"
+    },
+    "image": null,
+    "specs": [
+     {
+      "key": "display",
+      "label": {
+       "en": "Display",
+       "bn": "ডিসপ্লে"
+      },
+      "required": true
+     },
+     {
+      "key": "calling",
+      "label": {
+       "en": "Bluetooth calling",
+       "bn": "ব্লুটুথ কলিং"
+      },
+      "filter": true
+     },
+     {
+      "key": "battery",
+      "label": {
+       "en": "Battery life",
+       "bn": "ব্যাটারি লাইফ"
+      }
+     },
+     {
+      "key": "water",
+      "label": {
+       "en": "Water-resistance rating",
+       "bn": "ওয়াটার রেজিস্ট্যান্স রেটিং"
+      }
+     },
+     {
+      "key": "compat",
+      "label": {
+       "en": "Works with",
+       "bn": "যে ফোনে চলবে"
+      }
+     }
+    ]
+   },
+   {
+    "id": "accessories",
+    "slug": "accessories",
+    "parent": null,
+    "order": 5,
+    "active": true,
+    "name": {
+     "en": "Mobile accessories",
+     "bn": "মোবাইল এক্সেসরিজ"
+    },
+    "intro": {
+     "en": "Chargers, cables, power banks and protection.",
+     "bn": "চার্জার, ক্যাবল, পাওয়ার ব্যাংক ও প্রটেকশন।"
+    },
+    "image": null,
+    "specs": [
+     {
+      "key": "type",
+      "label": {
+       "en": "Type",
+       "bn": "ধরন"
+      },
+      "filter": true,
+      "required": true
+     },
+     {
+      "key": "output",
+      "label": {
+       "en": "Output",
+       "bn": "আউটপুট"
+      }
+     },
+     {
+      "key": "connector",
+      "label": {
+       "en": "Connector",
+       "bn": "কানেক্টর"
+      }
+     },
+     {
+      "key": "material",
+      "label": {
+       "en": "Material",
+       "bn": "উপাদান"
+      }
+     },
+     {
+      "key": "compat",
+      "label": {
+       "en": "Works with",
+       "bn": "যে ডিভাইসে চলবে"
+      }
+     }
+    ]
+   },
+   {
+    "id": "headphones",
+    "slug": "headphones",
+    "parent": "audio",
+    "order": 1,
+    "active": true,
+    "name": {
+     "en": "Headphones",
+     "bn": "হেডফোন"
+    },
+    "intro": {
+     "en": "Over-ear sound for long journeys.",
+     "bn": "লম্বা যাত্রার জন্য ওভার-ইয়ার সাউন্ড।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "earbuds",
+    "slug": "earbuds",
+    "parent": "audio",
+    "order": 2,
+    "active": true,
+    "name": {
+     "en": "Earbuds",
+     "bn": "ইয়ারবাড"
+    },
+    "intro": {
+     "en": "Small, wireless and easy to carry.",
+     "bn": "ছোট, ওয়্যারলেস, সহজে বহনযোগ্য।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "chargers",
+    "slug": "chargers",
+    "parent": "accessories",
+    "order": 1,
+    "active": true,
+    "name": {
+     "en": "Chargers",
+     "bn": "চার্জার"
+    },
+    "intro": {
+     "en": "Fast charging for phones and laptops.",
+     "bn": "ফোন ও ল্যাপটপের জন্য ফাস্ট চার্জিং।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "power-banks",
+    "slug": "power-banks",
+    "parent": "accessories",
+    "order": 2,
+    "active": true,
+    "name": {
+     "en": "Power banks",
+     "bn": "পাওয়ার ব্যাংক"
+    },
+    "intro": {
+     "en": "Extra charge away from the wall.",
+     "bn": "বাইরে থাকলেও বাড়তি চার্জ।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "cables",
+    "slug": "cables",
+    "parent": "accessories",
+    "order": 3,
+    "active": true,
+    "name": {
+     "en": "Cables",
+     "bn": "ক্যাবল"
+    },
+    "intro": {
+     "en": "Charging and data cables.",
+     "bn": "চার্জিং ও ডেটা ক্যাবল।"
+    },
+    "image": null,
+    "specs": []
+   },
+   {
+    "id": "cases",
+    "slug": "cases",
+    "parent": "accessories",
+    "order": 4,
+    "active": true,
+    "name": {
+     "en": "Phone cases",
+     "bn": "ফোন কেস"
+    },
+    "intro": {
+     "en": "Protection for your phone.",
+     "bn": "আপনার ফোনের সুরক্ষা।"
+    },
+    "image": null,
+    "specs": []
+   }
+  ],
+  "brands": [
+   {
+    "id": "mypower",
+    "slug": "mypower",
+    "name": "MyPower",
+    "order": 1,
+    "active": true,
+    "logo": null,
+    "website": "",
+    "intro": {
+     "en": "Our own lithium batteries for easy-bikes.",
+     "bn": "ইজি বাইকের জন্য আমাদের নিজস্ব লিথিয়াম ব্যাটারি।"
+    }
+   },
+   {
+    "id": "akij",
+    "slug": "akij",
+    "name": "AKIJ",
+    "order": 2,
+    "active": true,
+    "logo": null,
+    "website": "",
+    "intro": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "havit",
+    "slug": "havit",
+    "name": "Havit",
+    "order": 3,
+    "active": true,
+    "logo": null,
+    "website": "",
+    "intro": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "vivo",
+    "slug": "vivo",
+    "name": "vivo",
+    "order": 4,
+    "active": true,
+    "logo": null,
+    "website": "",
+    "intro": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "oppo",
+    "slug": "oppo",
+    "name": "OPPO",
+    "order": 5,
+    "active": true,
+    "logo": null,
+    "website": "",
+    "intro": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "tecno",
+    "slug": "tecno",
+    "name": "TECNO",
+    "order": 6,
+    "active": true,
+    "logo": null,
+    "website": "",
+    "intro": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "honor",
+    "slug": "honor",
+    "name": "HONOR",
+    "order": 7,
+    "active": true,
+    "logo": null,
+    "website": "",
+    "intro": {
+     "en": "",
+     "bn": ""
+    }
+   }
+  ],
+  "products": [
+   {
+    "id": "p1",
+    "slug": "mypower-51-2v-178ah",
+    "featured": true,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b51"
+    },
+    "extra": [
+     "battery-a-company"
+    ],
+    "name": {
+     "en": "MyPower 51.2V 178Ah LiFePO₄ battery",
+     "bn": "মাই পাওয়ার 51.2V 178Ah লিথিয়াম ব্যাটারি"
+    },
+    "short": {
+     "en": "9.1 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 9.1 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 16-cell LiFePO₄ pack rated at 51.2V and 178Ah, storing 9,114 Wh. It charges in about 6–7 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "16টি LiFePO₄ সেলের ব্যাটারি, 51.2V 178Ah, মোট শক্তি 9,114 Wh। 30A CC-CV চার্জারে প্রায় 6–7 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "30 months guarantee + 20 months warranty",
+     "bn": "৩০ মাস গ্যারান্টি + ২০ মাস ওয়ারেন্টি"
+    },
+    "pack": {
+     "volts": 51.2,
+     "ah": 178,
+     "wh": 9114,
+     "cells": 16,
+     "len": 700,
+     "kg": 72,
+     "hours": [
+      6,
+      7
+     ]
+    },
+    "specs": {
+     "voltage": "51.2V",
+     "capacity": "178Ah",
+     "energy": "9,114 Wh (9.1 kWh)",
+     "cell": "LiFePO₄, 16S (3.2V × 16)",
+     "fullCharge": "58.4V",
+     "cutoff": "40V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 6–7 hours",
+      "bn": "প্রায় 6–7 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "700 × 435 × 255 mm",
+     "weight": "72 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p1-v1",
+      "sku": "MP-512-178",
+      "options": {},
+      "price": 160000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 72,
+     "size": "700 × 435 × 255 mm"
+    }
+   },
+   {
+    "id": "p2",
+    "slug": "mypower-64v-178ah",
+    "featured": true,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b64s"
+    },
+    "extra": [
+     "battery-a-company"
+    ],
+    "name": {
+     "en": "MyPower 64V 178Ah LiFePO₄ battery",
+     "bn": "মাই পাওয়ার 64V 178Ah লিথিয়াম ব্যাটারি"
+    },
+    "short": {
+     "en": "11.4 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 11.4 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 20-cell LiFePO₄ pack rated at 64V and 178Ah, storing 11,392 Wh. It charges in about 6–7 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "20টি LiFePO₄ সেলের ব্যাটারি, 64V 178Ah, মোট শক্তি 11,392 Wh। 30A CC-CV চার্জারে প্রায় 6–7 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "30 months guarantee + 20 months warranty",
+     "bn": "৩০ মাস গ্যারান্টি + ২০ মাস ওয়ারেন্টি"
+    },
+    "pack": {
+     "volts": 64,
+     "ah": 178,
+     "wh": 11392,
+     "cells": 20,
+     "len": 840,
+     "kg": 89,
+     "hours": [
+      6,
+      7
+     ]
+    },
+    "specs": {
+     "voltage": "64V",
+     "capacity": "178Ah",
+     "energy": "11,392 Wh (11.4 kWh)",
+     "cell": "LiFePO₄, 20S (3.2V × 20)",
+     "fullCharge": "73V",
+     "cutoff": "50V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 6–7 hours",
+      "bn": "প্রায় 6–7 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "840 × 435 × 255 mm",
+     "weight": "89 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p2-v1",
+      "sku": "MP-64-178",
+      "options": {},
+      "price": 190000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 89,
+     "size": "840 × 435 × 255 mm"
+    }
+   },
+   {
+    "id": "p3",
+    "slug": "mypower-64v-206ah",
+    "featured": true,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b64l"
+    },
+    "extra": [
+     "battery-a-company"
+    ],
+    "name": {
+     "en": "MyPower 64V 206Ah LiFePO₄ battery",
+     "bn": "মাই পাওয়ার 64V 206Ah লিথিয়াম ব্যাটারি"
+    },
+    "short": {
+     "en": "13.2 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 13.2 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 20-cell LiFePO₄ pack rated at 64V and 206Ah, storing 13,184 Wh. It charges in about 7–8 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "20টি LiFePO₄ সেলের ব্যাটারি, 64V 206Ah, মোট শক্তি 13,184 Wh। 30A CC-CV চার্জারে প্রায় 7–8 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "30 months guarantee + 20 months warranty",
+     "bn": "৩০ মাস গ্যারান্টি + ২০ মাস ওয়ারেন্টি"
+    },
+    "pack": {
+     "volts": 64,
+     "ah": 206,
+     "wh": 13184,
+     "cells": 20,
+     "len": 955,
+     "kg": 102,
+     "hours": [
+      7,
+      8
+     ]
+    },
+    "specs": {
+     "voltage": "64V",
+     "capacity": "206Ah",
+     "energy": "13,184 Wh (13.2 kWh)",
+     "cell": "LiFePO₄, 20S (3.2V × 20)",
+     "fullCharge": "73V",
+     "cutoff": "50V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 7–8 hours",
+      "bn": "প্রায় 7–8 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "955 × 435 × 255 mm",
+     "weight": "102 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p3-v1",
+      "sku": "MP-64-206",
+      "options": {},
+      "price": 220000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 102,
+     "size": "955 × 435 × 255 mm"
+    }
+   },
+   {
+    "id": "p4",
+    "slug": "vivo-5g-smartphone",
+    "category": "mobile-phones",
+    "brand": "vivo",
+    "name": {
+     "en": "vivo 5G smartphone",
+     "bn": "vivo 5G স্মার্টফোন"
+    },
+    "short": {
+     "en": "A slim 5G phone with a bright AMOLED display.",
+     "bn": "উজ্জ্বল AMOLED ডিসপ্লের স্লিম 5G ফোন।"
+    },
+    "art": {
+     "type": "phone",
+     "cams": 3,
+     "img": "phone-1"
+    },
+    "specs": {
+     "network": "5G",
+     "display": "6.7″ AMOLED, 120Hz",
+     "camera": "50 MP",
+     "battery": "5,000 mAh",
+     "charging": "44W",
+     "os": "Android"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "A slim 5G phone with a bright AMOLED display. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "উজ্জ্বল AMOLED ডিসপ্লের স্লিম 5G ফোন। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [],
+    "variants": [
+     {
+      "id": "p4-v1",
+      "sku": "SMP-VV5G-1",
+      "options": {
+       "color": "Glacier",
+       "storage": "8/128GB"
+      },
+      "price": 32990,
+      "sale": 29990,
+      "stock": 9,
+      "at": {
+       "hq": 9
+      }
+     },
+     {
+      "id": "p4-v2",
+      "sku": "SMP-VV5G-2",
+      "options": {
+       "color": "Glacier",
+       "storage": "8/256GB"
+      },
+      "price": 35990,
+      "sale": 33490,
+      "stock": 5,
+      "at": {
+       "hq": 5
+      }
+     },
+     {
+      "id": "p4-v3",
+      "sku": "SMP-VV5G-3",
+      "options": {
+       "color": "Midnight",
+       "storage": "8/128GB"
+      },
+      "price": 32990,
+      "sale": 29990,
+      "stock": 7,
+      "at": {
+       "hq": 7
+      }
+     },
+     {
+      "id": "p4-v4",
+      "sku": "SMP-VV5G-4",
+      "options": {
+       "color": "Midnight",
+       "storage": "8/256GB"
+      },
+      "price": 35990,
+      "sale": 33490,
+      "stock": 0,
+      "at": {
+       "hq": 0
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p5",
+    "slug": "oppo-portrait-smartphone",
+    "category": "mobile-phones",
+    "brand": "oppo",
+    "name": {
+     "en": "OPPO portrait smartphone",
+     "bn": "OPPO পোর্ট্রেট স্মার্টফোন"
+    },
+    "short": {
+     "en": "Made for people who take a lot of portraits.",
+     "bn": "যারা প্রচুর পোর্ট্রেট ছবি তোলেন তাদের জন্য।"
+    },
+    "art": {
+     "type": "phone",
+     "cams": 2,
+     "img": "phone-2"
+    },
+    "specs": {
+     "network": "5G",
+     "display": "6.6″ AMOLED, 120Hz",
+     "camera": "64 MP",
+     "battery": "4,800 mAh",
+     "charging": "67W",
+     "os": "Android"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "Made for people who take a lot of portraits. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "যারা প্রচুর পোর্ট্রেট ছবি তোলেন তাদের জন্য। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [],
+    "variants": [
+     {
+      "id": "p5-v1",
+      "sku": "SMP-OPPO-1",
+      "options": {
+       "color": "Teal",
+       "storage": "8/256GB"
+      },
+      "price": 38990,
+      "sale": null,
+      "stock": 6,
+      "at": {
+       "hq": 6
+      }
+     },
+     {
+      "id": "p5-v2",
+      "sku": "SMP-OPPO-2",
+      "options": {
+       "color": "Pearl",
+       "storage": "8/256GB"
+      },
+      "price": 38990,
+      "sale": null,
+      "stock": 4,
+      "at": {
+       "hq": 4
+      }
+     },
+     {
+      "id": "p5-v3",
+      "sku": "SMP-OPPO-3",
+      "options": {
+       "color": "Pearl",
+       "storage": "12/256GB"
+      },
+      "price": 42990,
+      "sale": null,
+      "stock": 3,
+      "at": {
+       "hq": 3
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p6",
+    "slug": "tecno-big-battery-smartphone",
+    "category": "mobile-phones",
+    "brand": "tecno",
+    "name": {
+     "en": "TECNO big-battery smartphone",
+     "bn": "TECNO বিগ-ব্যাটারি স্মার্টফোন"
+    },
+    "short": {
+     "en": "A big battery and a big screen at a friendly price.",
+     "bn": "সাধ্যের দামে বড় ব্যাটারি ও বড় স্ক্রিন।"
+    },
+    "art": {
+     "type": "phone",
+     "cams": 4,
+     "img": "phone-3"
+    },
+    "specs": {
+     "network": "4G",
+     "display": "6.8″ IPS, 90Hz",
+     "camera": "50 MP",
+     "battery": "6,000 mAh",
+     "charging": "33W",
+     "os": "Android"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "A big battery and a big screen at a friendly price. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "সাধ্যের দামে বড় ব্যাটারি ও বড় স্ক্রিন। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [],
+    "variants": [
+     {
+      "id": "p6-v1",
+      "sku": "SMP-TCN-1",
+      "options": {
+       "color": "Midnight",
+       "storage": "4/128GB"
+      },
+      "price": 15990,
+      "sale": 14490,
+      "stock": 14,
+      "at": {
+       "hq": 14
+      }
+     },
+     {
+      "id": "p6-v2",
+      "sku": "SMP-TCN-2",
+      "options": {
+       "color": "Sunbeam",
+       "storage": "4/128GB"
+      },
+      "price": 15990,
+      "sale": 14490,
+      "stock": 8,
+      "at": {
+       "hq": 8
+      }
+     },
+     {
+      "id": "p6-v3",
+      "sku": "SMP-TCN-3",
+      "options": {
+       "color": "Midnight",
+       "storage": "8/128GB"
+      },
+      "price": 17990,
+      "sale": null,
+      "stock": 10,
+      "at": {
+       "hq": 10
+      }
+     }
+    ]
+   },
+   {
+    "id": "p7",
+    "slug": "honor-curved-display-smartphone",
+    "category": "mobile-phones",
+    "brand": "honor",
+    "name": {
+     "en": "HONOR curved-display smartphone",
+     "bn": "HONOR কার্ভড-ডিসপ্লে স্মার্টফোন"
+    },
+    "short": {
+     "en": "A light phone with a curved display.",
+     "bn": "কার্ভড ডিসপ্লের হালকা ফোন।"
+    },
+    "art": {
+     "type": "phone",
+     "cams": 3,
+     "img": "phone-4"
+    },
+    "specs": {
+     "network": "5G",
+     "display": "6.78″ AMOLED, 120Hz",
+     "camera": "108 MP",
+     "battery": "5,300 mAh",
+     "charging": "35W",
+     "os": "Android"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "A light phone with a curved display. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "কার্ভড ডিসপ্লের হালকা ফোন। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [],
+    "variants": [
+     {
+      "id": "p7-v1",
+      "sku": "SMP-HNR-1",
+      "options": {
+       "color": "Teal",
+       "storage": "8/256GB"
+      },
+      "price": 36990,
+      "sale": 34990,
+      "stock": 5,
+      "at": {
+       "hq": 5
+      }
+     },
+     {
+      "id": "p7-v2",
+      "sku": "SMP-HNR-2",
+      "options": {
+       "color": "Midnight",
+       "storage": "8/256GB"
+      },
+      "price": 36990,
+      "sale": 34990,
+      "stock": 2,
+      "at": {
+       "hq": 2
+      }
+     }
+    ]
+   },
+   {
+    "id": "p8",
+    "slug": "havit-over-ear-wireless-headphones",
+    "category": "audio",
+    "brand": "havit",
+    "name": {
+     "en": "Havit over-ear wireless headphones",
+     "bn": "Havit ওভার-ইয়ার ওয়্যারলেস হেডফোন"
+    },
+    "short": {
+     "en": "Soft cushions and long playtime for travel.",
+     "bn": "নরম কুশন ও লম্বা প্লেটাইম, ভ্রমণের জন্য।"
+    },
+    "art": {
+     "type": "headphones",
+     "img": "headphones"
+    },
+    "specs": {
+     "type": {
+      "en": "Over-ear",
+      "bn": "ওভার-ইয়ার"
+     },
+     "connectivity": "Bluetooth 5.3",
+     "anc": {
+      "en": "Yes",
+      "bn": "আছে"
+     },
+     "playtime": {
+      "en": "Up to 40 hours",
+      "bn": "সর্বোচ্চ 40 ঘণ্টা"
+     },
+     "port": "USB-C"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "Soft cushions and long playtime for travel. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "নরম কুশন ও লম্বা প্লেটাইম, ভ্রমণের জন্য। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [
+     "headphones"
+    ],
+    "variants": [
+     {
+      "id": "p8-v1",
+      "sku": "SMP-HVH-1",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 3490,
+      "sale": 2990,
+      "stock": 18,
+      "at": {
+       "hq": 18
+      }
+     },
+     {
+      "id": "p8-v2",
+      "sku": "SMP-HVH-2",
+      "options": {
+       "color": "Pearl"
+      },
+      "price": 3490,
+      "sale": 2990,
+      "stock": 11,
+      "at": {
+       "hq": 11
+      }
+     },
+     {
+      "id": "p8-v3",
+      "sku": "SMP-HVH-3",
+      "options": {
+       "color": "Teal"
+      },
+      "price": 3490,
+      "sale": null,
+      "stock": 6,
+      "at": {
+       "hq": 6
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p9",
+    "slug": "havit-true-wireless-earbuds",
+    "category": "audio",
+    "brand": "havit",
+    "name": {
+     "en": "Havit true wireless earbuds",
+     "bn": "Havit ট্রু ওয়্যারলেস ইয়ারবাড"
+    },
+    "short": {
+     "en": "Pocket-size earbuds with a charging case.",
+     "bn": "চার্জিং কেসসহ পকেট সাইজ ইয়ারবাড।"
+    },
+    "art": {
+     "type": "earbuds",
+     "img": "earbuds"
+    },
+    "specs": {
+     "type": {
+      "en": "Earbuds",
+      "bn": "ইয়ারবাড"
+     },
+     "connectivity": "Bluetooth 5.3",
+     "anc": {
+      "en": "No",
+      "bn": "নেই"
+     },
+     "playtime": {
+      "en": "Up to 24 hours with case",
+      "bn": "কেসসহ সর্বোচ্চ 24 ঘণ্টা"
+     },
+     "port": "USB-C"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "Pocket-size earbuds with a charging case. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "চার্জিং কেসসহ পকেট সাইজ ইয়ারবাড। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [
+     "earbuds"
+    ],
+    "variants": [
+     {
+      "id": "p9-v1",
+      "sku": "SMP-HVE-1",
+      "options": {
+       "color": "Pearl"
+      },
+      "price": 1890,
+      "sale": 1590,
+      "stock": 25,
+      "at": {
+       "hq": 25
+      }
+     },
+     {
+      "id": "p9-v2",
+      "sku": "SMP-HVE-2",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 1890,
+      "sale": 1590,
+      "stock": 3,
+      "at": {
+       "hq": 3
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p10",
+    "slug": "honor-noise-cancelling-earbuds",
+    "category": "audio",
+    "brand": "honor",
+    "name": {
+     "en": "HONOR noise-cancelling earbuds",
+     "bn": "HONOR নয়েজ-ক্যান্সেলিং ইয়ারবাড"
+    },
+    "short": {
+     "en": "Quieter calls on noisy roads.",
+     "bn": "ব্যস্ত রাস্তাতেও শান্ত কল।"
+    },
+    "art": {
+     "type": "earbuds",
+     "img": "earbuds-blue"
+    },
+    "specs": {
+     "type": {
+      "en": "Earbuds",
+      "bn": "ইয়ারবাড"
+     },
+     "connectivity": "Bluetooth 5.4",
+     "anc": {
+      "en": "Yes",
+      "bn": "আছে"
+     },
+     "playtime": {
+      "en": "Up to 30 hours with case",
+      "bn": "কেসসহ সর্বোচ্চ 30 ঘণ্টা"
+     },
+     "port": "USB-C"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "Quieter calls on noisy roads. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "ব্যস্ত রাস্তাতেও শান্ত কল। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [
+     "earbuds"
+    ],
+    "variants": [
+     {
+      "id": "p10-v1",
+      "sku": "SMP-HNE-1",
+      "options": {
+       "color": "Glacier"
+      },
+      "price": 4990,
+      "sale": null,
+      "stock": 7,
+      "at": {
+       "hq": 7
+      }
+     },
+     {
+      "id": "p10-v2",
+      "sku": "SMP-HNE-2",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 4990,
+      "sale": null,
+      "stock": 9,
+      "at": {
+       "hq": 9
+      }
+     }
+    ]
+   },
+   {
+    "id": "p11",
+    "slug": "honor-round-smartwatch",
+    "category": "smartwatches",
+    "brand": "honor",
+    "name": {
+     "en": "HONOR round smartwatch",
+     "bn": "HONOR রাউন্ড স্মার্টওয়াচ"
+    },
+    "short": {
+     "en": "A round AMOLED watch that takes calls.",
+     "bn": "কল ধরা যায় এমন গোল AMOLED ঘড়ি।"
+    },
+    "art": {
+     "type": "watch",
+     "round": true,
+     "img": "watch-round"
+    },
+    "specs": {
+     "display": "1.43″ AMOLED",
+     "calling": {
+      "en": "Yes",
+      "bn": "আছে"
+     },
+     "battery": {
+      "en": "Up to 10 days",
+      "bn": "সর্বোচ্চ 10 দিন"
+     },
+     "compat": "Android, iOS"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "A round AMOLED watch that takes calls. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "কল ধরা যায় এমন গোল AMOLED ঘড়ি। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [],
+    "variants": [
+     {
+      "id": "p11-v1",
+      "sku": "SMP-HNW-1",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 7990,
+      "sale": 6990,
+      "stock": 8,
+      "at": {
+       "hq": 8
+      }
+     },
+     {
+      "id": "p11-v2",
+      "sku": "SMP-HNW-2",
+      "options": {
+       "color": "Teal"
+      },
+      "price": 7990,
+      "sale": 6990,
+      "stock": 5,
+      "at": {
+       "hq": 5
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p12",
+    "slug": "havit-square-fitness-watch",
+    "category": "smartwatches",
+    "brand": "havit",
+    "name": {
+     "en": "Havit square fitness watch",
+     "bn": "Havit স্কয়ার ফিটনেস ওয়াচ"
+    },
+    "short": {
+     "en": "A light everyday watch for steps and sport.",
+     "bn": "হাঁটা ও খেলাধুলার জন্য হালকা ঘড়ি।"
+    },
+    "art": {
+     "type": "watch",
+     "img": "watch-square"
+    },
+    "specs": {
+     "display": "1.83″ TFT",
+     "calling": {
+      "en": "No",
+      "bn": "নেই"
+     },
+     "battery": {
+      "en": "Up to 7 days",
+      "bn": "সর্বোচ্চ 7 দিন"
+     },
+     "compat": "Android, iOS"
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "A light everyday watch for steps and sport. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "হাঁটা ও খেলাধুলার জন্য হালকা ঘড়ি। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [],
+    "variants": [
+     {
+      "id": "p12-v1",
+      "sku": "SMP-HVW-1",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 2490,
+      "sale": null,
+      "stock": 20,
+      "at": {
+       "hq": 20
+      }
+     },
+     {
+      "id": "p12-v2",
+      "sku": "SMP-HVW-2",
+      "options": {
+       "color": "Pearl"
+      },
+      "price": 2490,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     },
+     {
+      "id": "p12-v3",
+      "sku": "SMP-HVW-3",
+      "options": {
+       "color": "Sunbeam"
+      },
+      "price": 2490,
+      "sale": 2190,
+      "stock": 4,
+      "at": {
+       "hq": 4
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p13",
+    "slug": "65w-gan-fast-charger",
+    "category": "accessories",
+    "brand": "havit",
+    "name": {
+     "en": "65W GaN fast charger",
+     "bn": "65W GaN ফাস্ট চার্জার"
+    },
+    "short": {
+     "en": "Charges a phone and a laptop from one plug.",
+     "bn": "এক প্লাগেই ফোন ও ল্যাপটপ চার্জ।"
+    },
+    "art": {
+     "type": "charger",
+     "img": "charger"
+    },
+    "specs": {
+     "type": {
+      "en": "Charger",
+      "bn": "চার্জার"
+     },
+     "output": "65W max",
+     "connector": "2× USB-C, 1× USB-A",
+     "compat": {
+      "en": "Phones, tablets, laptops",
+      "bn": "ফোন, ট্যাব, ল্যাপটপ"
+     }
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "Charges a phone and a laptop from one plug. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "এক প্লাগেই ফোন ও ল্যাপটপ চার্জ। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [
+     "chargers"
+    ],
+    "variants": [
+     {
+      "id": "p13-v1",
+      "sku": "SMP-CHG-1",
+      "options": {
+       "color": "Pearl"
+      },
+      "price": 2290,
+      "sale": 1890,
+      "stock": 30,
+      "at": {
+       "hq": 30
+      }
+     },
+     {
+      "id": "p13-v2",
+      "sku": "SMP-CHG-2",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 2290,
+      "sale": 1890,
+      "stock": 16,
+      "at": {
+       "hq": 16
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p14",
+    "slug": "20-000-mah-power-bank",
+    "category": "accessories",
+    "brand": "havit",
+    "name": {
+     "en": "20,000 mAh power bank",
+     "bn": "20,000 mAh পাওয়ার ব্যাংক"
+    },
+    "short": {
+     "en": "Days of phone charging in one brick.",
+     "bn": "এক চার্জে কয়েক দিনের ব্যাকআপ।"
+    },
+    "art": {
+     "type": "powerbank",
+     "img": "powerbank"
+    },
+    "specs": {
+     "type": {
+      "en": "Power bank",
+      "bn": "পাওয়ার ব্যাংক"
+     },
+     "output": "22.5W",
+     "connector": "USB-C, USB-A",
+     "compat": {
+      "en": "Phones, earbuds, watches",
+      "bn": "ফোন, ইয়ারবাড, ঘড়ি"
+     }
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "Days of phone charging in one brick. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "এক চার্জে কয়েক দিনের ব্যাকআপ। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [
+     "power-banks"
+    ],
+    "variants": [
+     {
+      "id": "p14-v1",
+      "sku": "SMP-PWB-1",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 2490,
+      "sale": null,
+      "stock": 22,
+      "at": {
+       "hq": 22
+      }
+     },
+     {
+      "id": "p14-v2",
+      "sku": "SMP-PWB-2",
+      "options": {
+       "color": "Glacier"
+      },
+      "price": 2490,
+      "sale": null,
+      "stock": 9,
+      "at": {
+       "hq": 9
+      }
+     }
+    ],
+    "featured": true
+   },
+   {
+    "id": "p15",
+    "slug": "braided-3-in-1-charging-cable",
+    "category": "accessories",
+    "brand": "havit",
+    "name": {
+     "en": "Braided 3-in-1 charging cable",
+     "bn": "ব্রেইডেড ৩-ইন-১ চার্জিং ক্যাবল"
+    },
+    "short": {
+     "en": "One tough cable for three kinds of device.",
+     "bn": "তিন ধরনের ডিভাইসের জন্য একটি মজবুত ক্যাবল।"
+    },
+    "art": {
+     "type": "cable",
+     "img": "cable"
+    },
+    "specs": {
+     "type": {
+      "en": "Cable",
+      "bn": "ক্যাবল"
+     },
+     "connector": "USB-A – USB-C, Lightning, Micro-USB",
+     "material": {
+      "en": "Braided nylon",
+      "bn": "ব্রেইডেড নাইলন"
+     },
+     "compat": {
+      "en": "Phones, tablets, earbuds",
+      "bn": "ফোন, ট্যাব, ইয়ারবাড"
+     }
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "One tough cable for three kinds of device. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "তিন ধরনের ডিভাইসের জন্য একটি মজবুত ক্যাবল। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [
+     "cables"
+    ],
+    "variants": [
+     {
+      "id": "p15-v1",
+      "sku": "SMP-CBL-1",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 590,
+      "sale": 450,
+      "stock": 60,
+      "at": {
+       "hq": 60
+      }
+     },
+     {
+      "id": "p15-v2",
+      "sku": "SMP-CBL-2",
+      "options": {
+       "color": "Teal"
+      },
+      "price": 590,
+      "sale": 450,
+      "stock": 40,
+      "at": {
+       "hq": 40
+      }
+     }
+    ]
+   },
+   {
+    "id": "p16",
+    "slug": "shockproof-phone-case",
+    "category": "accessories",
+    "brand": "havit",
+    "name": {
+     "en": "Shockproof phone case",
+     "bn": "শকপ্রুফ ফোন কেস"
+    },
+    "short": {
+     "en": "Raised edges guard the camera and screen.",
+     "bn": "উঁচু কিনারা ক্যামেরা ও স্ক্রিন রক্ষা করে।"
+    },
+    "art": {
+     "type": "case",
+     "img": "case"
+    },
+    "specs": {
+     "type": {
+      "en": "Case",
+      "bn": "কেস"
+     },
+     "compat": {
+      "en": "Selected phone models",
+      "bn": "নির্বাচিত ফোন মডেল"
+     }
+    },
+    "sample": true,
+    "status": "published",
+    "description": {
+     "en": "Raised edges guard the camera and screen. This is a placeholder listing that shows how this category works. The final model, photos, specifications and price will replace it before launch.",
+     "bn": "উঁচু কিনারা ক্যামেরা ও স্ক্রিন রক্ষা করে। এটি একটি নমুনা পণ্য, এই ক্যাটাগরি কীভাবে কাজ করে তা দেখানোর জন্য। লঞ্চের আগে আসল মডেল, ছবি, স্পেসিফিকেশন ও দাম যোগ হবে।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "extra": [
+     "cases"
+    ],
+    "variants": [
+     {
+      "id": "p16-v1",
+      "sku": "SMP-CSE-1",
+      "options": {
+       "color": "Glacier"
+      },
+      "price": 690,
+      "sale": null,
+      "stock": 35,
+      "at": {
+       "hq": 35
+      }
+     },
+     {
+      "id": "p16-v2",
+      "sku": "SMP-CSE-2",
+      "options": {
+       "color": "Sunbeam"
+      },
+      "price": 690,
+      "sale": null,
+      "stock": 15,
+      "at": {
+       "hq": 15
+      }
+     },
+     {
+      "id": "p16-v3",
+      "sku": "SMP-CSE-3",
+      "options": {
+       "color": "Midnight"
+      },
+      "price": 690,
+      "sale": null,
+      "stock": 0,
+      "at": {
+       "hq": 0
+      }
+     }
+    ]
+   },
+   {
+    "id": "p1b",
+    "slug": "battery-b-company-51-2v-178ah",
+    "featured": false,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b51"
+    },
+    "extra": [
+     "battery-b-company"
+    ],
+    "name": {
+     "en": "51.2V 178Ah LiFePO₄ battery, B Company",
+     "bn": "51.2V 178Ah লিথিয়াম ব্যাটারি, B কোম্পানি"
+    },
+    "short": {
+     "en": "9.1 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 9.1 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 16-cell LiFePO₄ pack rated at 51.2V and 178Ah, storing 9,114 Wh. It charges in about 6–7 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "16টি LiFePO₄ সেলের ব্যাটারি, 51.2V 178Ah, মোট শক্তি 9,114 Wh। 30A CC-CV চার্জারে প্রায় 6–7 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "pack": {
+     "volts": 51.2,
+     "ah": 178,
+     "wh": 9114,
+     "cells": 16,
+     "len": 700,
+     "kg": 72,
+     "hours": [
+      6,
+      7
+     ]
+    },
+    "specs": {
+     "voltage": "51.2V",
+     "capacity": "178Ah",
+     "energy": "9,114 Wh (9.1 kWh)",
+     "cell": "LiFePO₄, 16S (3.2V × 16)",
+     "fullCharge": "58.4V",
+     "cutoff": "40V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 6–7 hours",
+      "bn": "প্রায় 6–7 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "700 × 435 × 255 mm",
+     "weight": "72 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p1b-v1",
+      "sku": "BC-512-178",
+      "options": {},
+      "price": 150000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 72,
+     "size": "700 × 435 × 255 mm"
+    },
+    "sample": true,
+    "offHome": true
+   },
+   {
+    "id": "p2b",
+    "slug": "battery-b-company-64v-178ah",
+    "featured": false,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b64s"
+    },
+    "extra": [
+     "battery-b-company"
+    ],
+    "name": {
+     "en": "64V 178Ah LiFePO₄ battery, B Company",
+     "bn": "64V 178Ah লিথিয়াম ব্যাটারি, B কোম্পানি"
+    },
+    "short": {
+     "en": "11.4 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 11.4 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 20-cell LiFePO₄ pack rated at 64V and 178Ah, storing 11,392 Wh. It charges in about 6–7 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "20টি LiFePO₄ সেলের ব্যাটারি, 64V 178Ah, মোট শক্তি 11,392 Wh। 30A CC-CV চার্জারে প্রায় 6–7 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "pack": {
+     "volts": 64,
+     "ah": 178,
+     "wh": 11392,
+     "cells": 20,
+     "len": 840,
+     "kg": 89,
+     "hours": [
+      6,
+      7
+     ]
+    },
+    "specs": {
+     "voltage": "64V",
+     "capacity": "178Ah",
+     "energy": "11,392 Wh (11.4 kWh)",
+     "cell": "LiFePO₄, 20S (3.2V × 20)",
+     "fullCharge": "73V",
+     "cutoff": "50V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 6–7 hours",
+      "bn": "প্রায় 6–7 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "840 × 435 × 255 mm",
+     "weight": "89 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p2b-v1",
+      "sku": "BC-64-178",
+      "options": {},
+      "price": 178000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 89,
+     "size": "840 × 435 × 255 mm"
+    },
+    "sample": true,
+    "offHome": true
+   },
+   {
+    "id": "p3b",
+    "slug": "battery-b-company-64v-206ah",
+    "featured": false,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b64l"
+    },
+    "extra": [
+     "battery-b-company"
+    ],
+    "name": {
+     "en": "64V 206Ah LiFePO₄ battery, B Company",
+     "bn": "64V 206Ah লিথিয়াম ব্যাটারি, B কোম্পানি"
+    },
+    "short": {
+     "en": "13.2 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 13.2 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 20-cell LiFePO₄ pack rated at 64V and 206Ah, storing 13,184 Wh. It charges in about 7–8 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "20টি LiFePO₄ সেলের ব্যাটারি, 64V 206Ah, মোট শক্তি 13,184 Wh। 30A CC-CV চার্জারে প্রায় 7–8 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "pack": {
+     "volts": 64,
+     "ah": 206,
+     "wh": 13184,
+     "cells": 20,
+     "len": 955,
+     "kg": 102,
+     "hours": [
+      7,
+      8
+     ]
+    },
+    "specs": {
+     "voltage": "64V",
+     "capacity": "206Ah",
+     "energy": "13,184 Wh (13.2 kWh)",
+     "cell": "LiFePO₄, 20S (3.2V × 20)",
+     "fullCharge": "73V",
+     "cutoff": "50V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 7–8 hours",
+      "bn": "প্রায় 7–8 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "955 × 435 × 255 mm",
+     "weight": "102 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p3b-v1",
+      "sku": "BC-64-206",
+      "options": {},
+      "price": 206000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 102,
+     "size": "955 × 435 × 255 mm"
+    },
+    "sample": true,
+    "offHome": true
+   },
+   {
+    "id": "p1c",
+    "slug": "battery-c-company-51-2v-178ah",
+    "featured": false,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b51"
+    },
+    "extra": [
+     "battery-c-company"
+    ],
+    "name": {
+     "en": "51.2V 178Ah LiFePO₄ battery, C Company",
+     "bn": "51.2V 178Ah লিথিয়াম ব্যাটারি, C কোম্পানি"
+    },
+    "short": {
+     "en": "9.1 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 9.1 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 16-cell LiFePO₄ pack rated at 51.2V and 178Ah, storing 9,114 Wh. It charges in about 6–7 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "16টি LiFePO₄ সেলের ব্যাটারি, 51.2V 178Ah, মোট শক্তি 9,114 Wh। 30A CC-CV চার্জারে প্রায় 6–7 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "pack": {
+     "volts": 51.2,
+     "ah": 178,
+     "wh": 9114,
+     "cells": 16,
+     "len": 700,
+     "kg": 72,
+     "hours": [
+      6,
+      7
+     ]
+    },
+    "specs": {
+     "voltage": "51.2V",
+     "capacity": "178Ah",
+     "energy": "9,114 Wh (9.1 kWh)",
+     "cell": "LiFePO₄, 16S (3.2V × 16)",
+     "fullCharge": "58.4V",
+     "cutoff": "40V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 6–7 hours",
+      "bn": "প্রায় 6–7 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "700 × 435 × 255 mm",
+     "weight": "72 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p1c-v1",
+      "sku": "CC-512-178",
+      "options": {},
+      "price": 142000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 72,
+     "size": "700 × 435 × 255 mm"
+    },
+    "sample": true,
+    "offHome": true
+   },
+   {
+    "id": "p2c",
+    "slug": "battery-c-company-64v-178ah",
+    "featured": false,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b64s"
+    },
+    "extra": [
+     "battery-c-company"
+    ],
+    "name": {
+     "en": "64V 178Ah LiFePO₄ battery, C Company",
+     "bn": "64V 178Ah লিথিয়াম ব্যাটারি, C কোম্পানি"
+    },
+    "short": {
+     "en": "11.4 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 11.4 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 20-cell LiFePO₄ pack rated at 64V and 178Ah, storing 11,392 Wh. It charges in about 6–7 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "20টি LiFePO₄ সেলের ব্যাটারি, 64V 178Ah, মোট শক্তি 11,392 Wh। 30A CC-CV চার্জারে প্রায় 6–7 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "pack": {
+     "volts": 64,
+     "ah": 178,
+     "wh": 11392,
+     "cells": 20,
+     "len": 840,
+     "kg": 89,
+     "hours": [
+      6,
+      7
+     ]
+    },
+    "specs": {
+     "voltage": "64V",
+     "capacity": "178Ah",
+     "energy": "11,392 Wh (11.4 kWh)",
+     "cell": "LiFePO₄, 20S (3.2V × 20)",
+     "fullCharge": "73V",
+     "cutoff": "50V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 6–7 hours",
+      "bn": "প্রায় 6–7 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "840 × 435 × 255 mm",
+     "weight": "89 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p2c-v1",
+      "sku": "CC-64-178",
+      "options": {},
+      "price": 169000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 89,
+     "size": "840 × 435 × 255 mm"
+    },
+    "sample": true,
+    "offHome": true
+   },
+   {
+    "id": "p3c",
+    "slug": "battery-c-company-64v-206ah",
+    "featured": false,
+    "status": "published",
+    "category": "lithium-batteries",
+    "brand": "mypower",
+    "art": {
+     "type": "battery",
+     "img": "b64l"
+    },
+    "extra": [
+     "battery-c-company"
+    ],
+    "name": {
+     "en": "64V 206Ah LiFePO₄ battery, C Company",
+     "bn": "64V 206Ah লিথিয়াম ব্যাটারি, C কোম্পানি"
+    },
+    "short": {
+     "en": "13.2 kWh lithium pack for easy-bikes, with a built-in BMS.",
+     "bn": "ইজি বাইকের জন্য 13.2 kWh লিথিয়াম ব্যাটারি, বিল্ট-ইন BMS সহ।"
+    },
+    "description": {
+     "en": "A 20-cell LiFePO₄ pack rated at 64V and 206Ah, storing 13,184 Wh. It charges in about 7–8 hours on a 30A CC-CV charger, and the built-in battery management system protects the cells. Match the voltage to your easy-bike's motor controller before you order; call us if you are not sure.",
+     "bn": "20টি LiFePO₄ সেলের ব্যাটারি, 64V 206Ah, মোট শক্তি 13,184 Wh। 30A CC-CV চার্জারে প্রায় 7–8 ঘণ্টায় চার্জ হয় এবং বিল্ট-ইন BMS সেলগুলোকে সুরক্ষা দেয়। অর্ডারের আগে আপনার ইজি বাইকের কন্ট্রোলারের ভোল্টেজ মিলিয়ে নিন; নিশ্চিত না হলে আমাদের কল করুন।"
+    },
+    "warranty": {
+     "en": "Warranty to be confirmed per product",
+     "bn": "পণ্যভেদে ওয়ারেন্টি নিশ্চিত করা হবে"
+    },
+    "pack": {
+     "volts": 64,
+     "ah": 206,
+     "wh": 13184,
+     "cells": 20,
+     "len": 955,
+     "kg": 102,
+     "hours": [
+      7,
+      8
+     ]
+    },
+    "specs": {
+     "voltage": "64V",
+     "capacity": "206Ah",
+     "energy": "13,184 Wh (13.2 kWh)",
+     "cell": "LiFePO₄, 20S (3.2V × 20)",
+     "fullCharge": "73V",
+     "cutoff": "50V",
+     "mode": "CC-CV",
+     "chargeTime": {
+      "en": "About 7–8 hours",
+      "bn": "প্রায় 7–8 ঘণ্টা"
+     },
+     "bms": {
+      "en": "Built-in BMS",
+      "bn": "বিল্ট-ইন BMS"
+     },
+     "size": "955 × 435 × 255 mm",
+     "weight": "102 kg",
+     "temp": {
+      "en": "Charge 0–45°C, discharge -20–55°C",
+      "bn": "চার্জ 0–45°C, ডিসচার্জ -20–55°C"
+     }
+    },
+    "variants": [
+     {
+      "id": "p3c-v1",
+      "sku": "CC-64-206",
+      "options": {},
+      "price": 196000,
+      "sale": null,
+      "stock": 12,
+      "at": {
+       "hq": 12
+      }
+     }
+    ],
+    "ship": {
+     "kg": 102,
+     "size": "955 × 435 × 255 mm"
+    },
+    "sample": true,
+    "offHome": true
+   }
+  ],
+  "coupons": [
+   {
+    "id": "c1",
+    "code": "WELCOME5",
+    "type": "percent",
+    "value": 5,
+    "minOrder": 1000,
+    "maxDiscount": 1000,
+    "active": true,
+    "start": "",
+    "end": "",
+    "limit": null,
+    "categories": []
+   },
+   {
+    "id": "c2",
+    "code": "RIDE2000",
+    "type": "fixed",
+    "value": 2000,
+    "minOrder": 150000,
+    "maxDiscount": null,
+    "active": true,
+    "start": "",
+    "end": "",
+    "limit": null,
+    "categories": [
+     "lithium-batteries"
+    ]
+   }
+  ],
+  "faqs": [
+   {
+    "id": "f1",
+    "topic": {
+     "en": "Batteries",
+     "bn": "ব্যাটারি"
+    },
+    "q": {
+     "en": "Which battery fits my easy-bike?",
+     "bn": "আমার ইজি বাইকে কোন ব্যাটারি লাগবে?"
+    },
+    "a": {
+     "en": "Match the voltage first. A 51.2V pack and a 64V pack are not interchangeable, so check the rating on your motor controller. After that, a higher Ah stores more energy. Measure the battery bay too: the packs are 700, 840 and 955 mm long.",
+     "bn": "প্রথমে ভোল্টেজ মিলিয়ে নিন। 51.2V আর 64V ব্যাটারি একটির বদলে আরেকটি ব্যবহার করা যায় না, তাই কন্ট্রোলারের রেটিং দেখে নিন। এরপর Ah যত বেশি, শক্তি তত বেশি জমা থাকে। ব্যাটারি রাখার জায়গাটিও মাপুন: দৈর্ঘ্য 700, 840 ও 955 মিমি।"
+    }
+   },
+   {
+    "id": "f2",
+    "topic": {
+     "en": "Batteries",
+     "bn": "ব্যাটারি"
+    },
+    "q": {
+     "en": "How long does charging take?",
+     "bn": "চার্জ হতে কত সময় লাগে?"
+    },
+    "a": {
+     "en": "On a 30A charger, the 178Ah packs take about 6–7 hours and the 206Ah pack takes about 7–8 hours.",
+     "bn": "30A চার্জারে 178Ah ব্যাটারিতে প্রায় ৬–৭ ঘণ্টা এবং 206Ah ব্যাটারিতে প্রায় ৭–৮ ঘণ্টা লাগে।"
+    }
+   },
+   {
+    "id": "f3",
+    "topic": {
+     "en": "Batteries",
+     "bn": "ব্যাটারি"
+    },
+    "q": {
+     "en": "What guarantee do MyPower batteries carry?",
+     "bn": "মাই পাওয়ার ব্যাটারিতে কত দিনের গ্যারান্টি?"
+    },
+    "a": {
+     "en": "30 months guarantee plus 20 months warranty. The written terms explain what each part covers.",
+     "bn": "৩০ মাস গ্যারান্টি এবং ২০ মাস ওয়ারেন্টি। কোনটিতে কী কী পাওয়া যাবে তা লিখিত শর্তে থাকবে।"
+    }
+   },
+   {
+    "id": "f4",
+    "topic": {
+     "en": "Orders",
+     "bn": "অর্ডার"
+    },
+    "q": {
+     "en": "Do I need an account to order?",
+     "bn": "অর্ডার করতে অ্যাকাউন্ট লাগবে?"
+    },
+    "a": {
+     "en": "No. Give your name, mobile number and address at checkout. An account only saves your addresses and shows your past orders.",
+     "bn": "না। চেকআউটে নাম, মোবাইল নম্বর ও ঠিকানা দিলেই হবে। অ্যাকাউন্ট থাকলে ঠিকানা সংরক্ষিত থাকে এবং আগের অর্ডার দেখা যায়।"
+    }
+   },
+   {
+    "id": "f5",
+    "topic": {
+     "en": "Orders",
+     "bn": "অর্ডার"
+    },
+    "q": {
+     "en": "How do I track an order?",
+     "bn": "অর্ডার ট্র্যাক করব কীভাবে?"
+    },
+    "a": {
+     "en": "Open Track order and enter the order number and the mobile number you used.",
+     "bn": "অর্ডার ট্র্যাক পেজে অর্ডার নম্বর ও মোবাইল নম্বর দিন।"
+    }
+   },
+   {
+    "id": "f6",
+    "topic": {
+     "en": "Payment",
+     "bn": "পেমেন্ট"
+    },
+    "q": {
+     "en": "Can I pay by EMI?",
+     "bn": "কিস্তিতে কেনা যাবে?"
+    },
+    "a": {
+     "en": "Yes, for batteries. Choose EMI at checkout and pay by card through SSLCommerz, or send an EMI request and we call you. A request is not an approval; the bank or financing partner decides.",
+     "bn": "হ্যাঁ, ব্যাটারির জন্য। চেকআউটে EMI বেছে SSLCommerz এ কার্ড দিয়ে পেমেন্ট করুন, অথবা EMI অনুরোধ পাঠান, আমরা কল করব। অনুরোধ মানেই অনুমোদন নয়; সিদ্ধান্ত ব্যাংক বা ফাইন্যান্সিং পার্টনারের।"
+    }
+   }
+  ],
+  "branches": [
+   {
+    "id": "hq",
+    "code": "DHK-01",
+    "name": {
+     "en": "Head office",
+     "bn": "হেড অফিস"
+    },
+    "address": {
+     "en": "House 117, Road 9/A, Dhanmondi, Dhaka",
+     "bn": "হাউস ১১৭, রোড ৯/এ, ধানমন্ডি, ঢাকা"
+    },
+    "phone": "01711-355143",
+    "email": "info@mypowerbd.com",
+    "hours": {
+     "en": "",
+     "bn": ""
+    },
+    "services": {
+     "en": "Sales, warranty support",
+     "bn": "বিক্রয়, ওয়ারেন্টি সাপোর্ট"
+    },
+    "lat": "",
+    "lng": "",
+    "manager": "",
+    "active": true
+   }
+  ],
+  "banners": [
+   {
+    "id": "ride",
+    "title": {
+     "en": "Power from lithium. Trust in MyPower.",
+     "bn": "শক্তি লিথিয়ামে, ভরসা মাই পাওয়ারে"
+    },
+    "text": {
+     "en": "Not sure which battery fits your easy-bike? Tell us its voltage and we will help you choose.",
+     "bn": "আপনার ইজি বাইকে কোন ব্যাটারি মানাবে নিশ্চিত নন? ভোল্টেজ জানান, আমরা বেছে দিতে সাহায্য করব।"
+    },
+    "label": {
+     "en": "",
+     "bn": ""
+    },
+    "link": "",
+    "image": null,
+    "order": 1,
+    "active": true,
+    "start": "",
+    "end": ""
+   },
+   {
+    "id": "opening",
+    "title": {
+     "en": "Our shop opens on 15 January 2027",
+     "bn": "১৫ জানুয়ারি ২০২৭ আমাদের শপ উদ্বোধন"
+    },
+    "text": {
+     "en": "Come and see the batteries, phones and accessories in person.",
+     "bn": "ব্যাটারি, ফোন ও এক্সেসরিজ সামনে থেকে দেখতে চলে আসুন।"
+    },
+    "label": {
+     "en": "See branches",
+     "bn": "শাখা দেখুন"
+    },
+    "link": "/branches",
+    "image": null,
+    "order": 2,
+    "active": false,
+    "start": "",
+    "end": "2027-01-31"
+   }
+  ],
+  "pages": [
+   {
+    "id": "terms",
+    "title": {
+     "en": "Terms & conditions",
+     "bn": "শর্তাবলি"
+    },
+    "body": [
+     {
+      "heading": {
+       "en": "Orders",
+       "bn": "অর্ডার"
+      },
+      "text": {
+       "en": "An order is confirmed when our team contacts you and accepts it. Prices and stock are checked again when you place the order.",
+       "bn": "আমাদের টিম যোগাযোগ করে গ্রহণ করলে অর্ডার নিশ্চিত হয়। অর্ডার দেওয়ার সময় দাম ও স্টক আবার যাচাই করা হয়।"
+      }
+     },
+     {
+      "heading": {
+       "en": "Product information",
+       "bn": "পণ্যের তথ্য"
+      },
+      "text": {
+       "en": "Battery dimensions, weight and charging times are approximate. Confirm voltage and fit before you buy.",
+       "bn": "ব্যাটারির মাপ, ওজন ও চার্জিং সময় আনুমানিক। কেনার আগে ভোল্টেজ ও মাপ মিলিয়ে নিন।"
+      }
+     }
+    ],
+    "status": "review",
+    "seoTitle": {
+     "en": "",
+     "bn": ""
+    },
+    "seoText": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "privacy",
+    "title": {
+     "en": "Privacy policy",
+     "bn": "গোপনীয়তা নীতি"
+    },
+    "body": [
+     {
+      "heading": {
+       "en": "What we collect",
+       "bn": "আমরা যা সংগ্রহ করি"
+      },
+      "text": {
+       "en": "Your name, mobile number, address and order details, so we can deliver and support your order.",
+       "bn": "নাম, মোবাইল নম্বর, ঠিকানা ও অর্ডারের তথ্য, যাতে পণ্য পৌঁছানো ও সেবা দেওয়া যায়।"
+      }
+     },
+     {
+      "heading": {
+       "en": "What we never store",
+       "bn": "আমরা যা সংরক্ষণ করি না"
+      },
+      "text": {
+       "en": "Card numbers and wallet PINs. Payments are handled on the payment provider's own page.",
+       "bn": "কার্ড নম্বর ও ওয়ালেট পিন। পেমেন্ট হয় পেমেন্ট প্রোভাইডারের নিজস্ব পেজে।"
+      }
+     }
+    ],
+    "status": "review",
+    "seoTitle": {
+     "en": "",
+     "bn": ""
+    },
+    "seoText": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "delivery",
+    "title": {
+     "en": "Delivery policy",
+     "bn": "ডেলিভারি নীতি"
+    },
+    "body": [
+     {
+      "heading": {
+       "en": "Phones and accessories",
+       "bn": "ফোন ও এক্সেসরিজ"
+      },
+      "text": {
+       "en": "The delivery charge depends on whether the address is inside Dhaka and is shown before you place the order.",
+       "bn": "ঠিকানা ঢাকার ভেতরে নাকি বাইরে তার ওপর চার্জ নির্ভর করে এবং অর্ডারের আগেই দেখানো হয়।"
+      }
+     },
+     {
+      "heading": {
+       "en": "Lithium batteries",
+       "bn": "লিথিয়াম ব্যাটারি"
+      },
+      "text": {
+       "en": "Batteries weigh 72 to 102 kg, so our team confirms the delivery method and charge with you by phone.",
+       "bn": "ব্যাটারির ওজন 72 থেকে 102 কেজি, তাই ডেলিভারির পদ্ধতি ও চার্জ আমাদের টিম ফোনে নিশ্চিত করে।"
+      }
+     }
+    ],
+    "status": "review",
+    "seoTitle": {
+     "en": "",
+     "bn": ""
+    },
+    "seoText": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "returns",
+    "title": {
+     "en": "Return & refund policy",
+     "bn": "রিটার্ন ও রিফান্ড নীতি"
+    },
+    "body": [
+     {
+      "heading": {
+       "en": "Check on delivery",
+       "bn": "ডেলিভারির সময় দেখে নিন"
+      },
+      "text": {
+       "en": "Check the product when it arrives and tell us at once if it is damaged or wrong.",
+       "bn": "পণ্য হাতে পেয়ে দেখে নিন। ক্ষতিগ্রস্ত বা ভুল পণ্য হলে সঙ্গে সঙ্গে জানান।"
+      }
+     },
+     {
+      "heading": {
+       "en": "Time limits",
+       "bn": "সময়সীমা"
+      },
+      "text": {
+       "en": "Return periods for each category will be published here once approved.",
+       "bn": "অনুমোদনের পর প্রতিটি ক্যাটাগরির রিটার্নের সময়সীমা এখানে থাকবে।"
+      }
+     }
+    ],
+    "status": "review",
+    "seoTitle": {
+     "en": "",
+     "bn": ""
+    },
+    "seoText": {
+     "en": "",
+     "bn": ""
+    }
+   },
+   {
+    "id": "warranty",
+    "title": {
+     "en": "Warranty terms",
+     "bn": "ওয়ারেন্টির শর্ত"
+    },
+    "body": [
+     {
+      "heading": {
+       "en": "MyPower batteries",
+       "bn": "মাই পাওয়ার ব্যাটারি"
+      },
+      "text": {
+       "en": "30 months guarantee plus 20 months warranty, 50 months in total.",
+       "bn": "৩০ মাস গ্যারান্টি ও ২০ মাস ওয়ারেন্টি, মোট ৫০ মাস।"
+      }
+     },
+     {
+      "heading": {
+       "en": "To make a claim",
+       "bn": "দাবি করতে"
+      },
+      "text": {
+       "en": "Keep your invoice and serial number. Register the product, then send a claim with a short description of the problem.",
+       "bn": "ইনভয়েস ও সিরিয়াল নম্বর রেখে দিন। পণ্য রেজিস্টার করুন, তারপর সমস্যার বিবরণসহ দাবি পাঠান।"
+      }
+     }
+    ],
+    "status": "review",
+    "seoTitle": {
+     "en": "",
+     "bn": ""
+    },
+    "seoText": {
+     "en": "",
+     "bn": ""
+    }
+   }
+  ],
+  "orders": [],
+  "requests": [],
+  "reviews": [],
+  "movements": [],
+  "audits": []
+ }
+}
